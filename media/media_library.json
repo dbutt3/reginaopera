@@ -1,0 +1,5268 @@
+{
+  "schema_version": "1.0",
+  "project": "My Media Library",
+  "last_updated": "2026-12-06T18:59:43.870722+00:00",
+  "collections": [
+    {
+      "collection_id": "col_001",
+      "title": "Regina Opera Image Collection",
+      "description": "Photos and graphics from reginaopera.org",
+      "cover_media_id": "med_9ceaf6a3",
+      "items": [
+        {
+          "media_id": "med_9ceaf6a3",
+          "type": "image",
+          "title": "2014 15 Postcard Seville",
+          "url": "https://www.reginaopera.org/images/2014-15%20Postcard%20Seville_small.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/2014-15%20Postcard%20Seville_small.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 500,
+            "height": 347
+          },
+          "tags": [
+            "jpeg",
+            "postcard"
+          ],
+          "captured_at": "2014-01-01T00:00:00+00:00",
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_2898c5c3",
+          "type": "image",
+          "title": "2021 06 06 Free Concert",
+          "url": "https://www.reginaopera.org/images/2021-06-06%20Free%20Concert.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/2021-06-06%20Free%20Concert.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 588,
+            "height": 683
+          },
+          "tags": [
+            "jpeg",
+            "concert"
+          ],
+          "captured_at": "2021-06-06T00:00:00+00:00",
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_7fe94fe3",
+          "type": "image",
+          "title": "2021 06 26 Free Concert photo strip",
+          "url": "https://www.reginaopera.org/images/2021-06-26%20Free%20Concert%20photo%20strip.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/2021-06-26%20Free%20Concert%20photo%20strip.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 678,
+            "height": 173
+          },
+          "tags": [
+            "jpeg",
+            "concert",
+            "photo-strip",
+            "photograph"
+          ],
+          "captured_at": "2021-06-26T00:00:00+00:00",
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_20f028c9",
+          "type": "image",
+          "title": "2024 04 04 Donor Logo Strip",
+          "url": "https://www.reginaopera.org/images/2024-04-04%20Donor%20Logo%20Strip.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/2024-04-04%20Donor%20Logo%20Strip.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 800,
+            "height": 67
+          },
+          "tags": [
+            "logo",
+            "donor",
+            "jpeg",
+            "photo-strip"
+          ],
+          "captured_at": "2024-04-04T00:00:00+00:00",
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_1987a47",
+          "type": "image",
+          "title": "2025 Winter Gala Photo Strip",
+          "url": "https://www.reginaopera.org/images/2025%20Winter%20Gala%20Photo%20Strip.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/2025%20Winter%20Gala%20Photo%20Strip.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 803,
+            "height": 473
+          },
+          "tags": [
+            "photograph",
+            "jpeg",
+            "photo-strip",
+            "gala"
+          ],
+          "captured_at": "2025-01-01T00:00:00+00:00",
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_96804e80",
+          "type": "image",
+          "title": "2025 09 Donor Logo Strip",
+          "url": "https://www.reginaopera.org/images/2025-09%20Donor%20Logo%20Strip.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/2025-09%20Donor%20Logo%20Strip.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 650,
+            "height": 57
+          },
+          "tags": [
+            "logo",
+            "donor",
+            "jpeg",
+            "photo-strip"
+          ],
+          "captured_at": "2025-01-01T00:00:00+00:00",
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_3d70f189",
+          "type": "image",
+          "title": "640px Georges bizet",
+          "url": "https://www.reginaopera.org/images/640px-Georges_bizet.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/640px-Georges_bizet.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 300,
+            "height": 414
+          },
+          "tags": [
+            "jpeg"
+          ],
+          "captured_at": null,
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_aec62774",
+          "type": "image",
+          "title": "AIDA  POSTCARD",
+          "url": "https://www.reginaopera.org/images/AIDA%20%20POSTCARD.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/AIDA%20%20POSTCARD.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 906,
+            "height": 591
+          },
+          "tags": [
+            "opera-aida",
+            "jpeg",
+            "postcard"
+          ],
+          "captured_at": null,
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_464a453c",
+          "type": "image",
+          "title": "Aida Hilaire 5 12 18",
+          "url": "https://www.reginaopera.org/images/Aida%20Hilaire%205-12-18.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/Aida%20Hilaire%205-12-18.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 400,
+            "height": 328
+          },
+          "tags": [
+            "opera-aida",
+            "jpeg"
+          ],
+          "captured_at": null,
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_df705760",
+          "type": "image",
+          "title": "Aida still",
+          "url": "https://www.reginaopera.org/images/Aida%20still.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/Aida%20still.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 500,
+            "height": 458
+          },
+          "tags": [
+            "opera-aida",
+            "jpeg"
+          ],
+          "captured_at": null,
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_83bf8120",
+          "type": "image",
+          "title": "AidaScoreCover",
+          "url": "https://www.reginaopera.org/images/AidaScoreCover_cropped.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/AidaScoreCover_cropped.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 720,
+            "height": 742
+          },
+          "tags": [
+            "jpeg",
+            "opera-aida",
+            "score",
+            "cover"
+          ],
+          "captured_at": null,
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_161f825",
+          "type": "image",
+          "title": "BOBK 2020 Logo",
+          "url": "https://www.reginaopera.org/images/BOBK%202020%20Logo.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/BOBK%202020%20Logo.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 500,
+            "height": 333
+          },
+          "tags": [
+            "logo",
+            "jpeg"
+          ],
+          "captured_at": "2020-01-01T00:00:00+00:00",
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_b3972cb2",
+          "type": "image",
+          "title": "BOBK 19 LOGO",
+          "url": "https://www.reginaopera.org/images/BOBK-19-LOGO.png",
+          "thumbnail_url": "https://www.reginaopera.org/images/BOBK-19-LOGO.png",
+          "mime_type": "image/png",
+          "dimensions": {
+            "width": 600,
+            "height": 360
+          },
+          "tags": [
+            "logo",
+            "png"
+          ],
+          "captured_at": null,
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_23a9fd03",
+          "type": "image",
+          "title": "BOBK2023 logo Empire New AT",
+          "url": "https://www.reginaopera.org/images/BOBK2023-logo_Empire_New_AT.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/BOBK2023-logo_Empire_New_AT.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 600,
+            "height": 399
+          },
+          "tags": [
+            "logo",
+            "jpeg"
+          ],
+          "captured_at": "2023-01-01T00:00:00+00:00",
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_8ef1ba83",
+          "type": "image",
+          "title": "Ballo 2014 postcard FRONT",
+          "url": "https://www.reginaopera.org/images/Ballo%202014%20postcard%20FRONT.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/Ballo%202014%20postcard%20FRONT.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 500,
+            "height": 325
+          },
+          "tags": [
+            "jpeg",
+            "postcard"
+          ],
+          "captured_at": "2020-01-01T00:00:00+00:00",
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_6ce4af64",
+          "type": "image",
+          "title": "BalloLineArt",
+          "url": "https://www.reginaopera.org/images/BalloLineArt.png",
+          "thumbnail_url": "https://www.reginaopera.org/images/BalloLineArt.png",
+          "mime_type": "image/png",
+          "dimensions": {
+            "width": 400,
+            "height": 241
+          },
+          "tags": [
+            "png"
+          ],
+          "captured_at": null,
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_5cfcc10a",
+          "type": "image",
+          "title": "Barber 2015 postcard small",
+          "url": "https://www.reginaopera.org/images/Barber%202015%20postcard%20small.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/Barber%202015%20postcard%20small.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 700,
+            "height": 452
+          },
+          "tags": [
+            "jpeg",
+            "postcard"
+          ],
+          "captured_at": "2020-01-01T00:00:00+00:00",
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_3ab005f6",
+          "type": "image",
+          "title": "Best of Bklyn winners logo 2024",
+          "url": "https://www.reginaopera.org/images/Best%20of%20Bklyn%20winners_logo_2024.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/Best%20of%20Bklyn%20winners_logo_2024.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 500,
+            "height": 352
+          },
+          "tags": [
+            "logo",
+            "jpeg"
+          ],
+          "captured_at": "2024-01-01T00:00:00+00:00",
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_35d86d9f",
+          "type": "image",
+          "title": "Best of Brooklyn logo no year",
+          "url": "https://www.reginaopera.org/images/Best%20of%20Brooklyn%20logo%20no%20year.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/Best%20of%20Brooklyn%20logo%20no%20year.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 500,
+            "height": 242
+          },
+          "tags": [
+            "logo",
+            "jpeg"
+          ],
+          "captured_at": null,
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_3e49dcfb",
+          "type": "image",
+          "title": "BestOfBrooklynWeBeenNominated 2025",
+          "url": "https://www.reginaopera.org/images/BestOfBrooklynWeBeenNominated-2025.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/BestOfBrooklynWeBeenNominated-2025.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 350,
+            "height": 363
+          },
+          "tags": [
+            "jpeg"
+          ],
+          "captured_at": "2025-01-01T00:00:00+00:00",
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_26aac309",
+          "type": "image",
+          "title": "BestOfBrooklyn Nom logo 2026",
+          "url": "https://www.reginaopera.org/images/BestOfBrooklyn_Nom_logo_2026.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/BestOfBrooklyn_Nom_logo_2026.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 3815,
+            "height": 3687
+          },
+          "tags": [
+            "logo",
+            "jpeg"
+          ],
+          "captured_at": "2026-01-01T00:00:00+00:00",
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_d92697eb",
+          "type": "image",
+          "title": "BestOfBrooklyn Nom logo 2027",
+          "url": "https://www.reginaopera.org/images/BestOfBrooklyn_Nom_logo_2027.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/BestOfBrooklyn_Nom_logo_2027.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 3815,
+            "height": 3687
+          },
+          "tags": [
+            "logo",
+            "jpeg"
+          ],
+          "captured_at": "2027-01-01T00:00:00+00:00",
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_8a3fec24",
+          "type": "image",
+          "title": "BloombergConnects PrimaryWordmark Black",
+          "url": "https://www.reginaopera.org/images/BloombergConnects_PrimaryWordmark_Black_lg.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/BloombergConnects_PrimaryWordmark_Black_lg.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 200,
+            "height": 70
+          },
+          "tags": [
+            "jpeg"
+          ],
+          "captured_at": null,
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_93ef7668",
+          "type": "image",
+          "title": "BloombergConnects PrimaryWordmark Black",
+          "url": "https://www.reginaopera.org/images/BloombergConnects_PrimaryWordmark_Black_sm.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/BloombergConnects_PrimaryWordmark_Black_sm.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 85,
+            "height": 30
+          },
+          "tags": [
+            "icon",
+            "jpeg"
+          ],
+          "captured_at": null,
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_2a9c9289",
+          "type": "image",
+          "title": "Boheme 2019 cover image",
+          "url": "https://www.reginaopera.org/images/Boheme%202019%20cover%20image.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/Boheme%202019%20cover%20image.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 300,
+            "height": 192
+          },
+          "tags": [
+            "jpeg",
+            "opera-boheme",
+            "cover"
+          ],
+          "captured_at": "2020-01-01T00:00:00+00:00",
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_835cae4d",
+          "type": "image",
+          "title": "Boheme poster cropped",
+          "url": "https://www.reginaopera.org/images/Boheme%20poster%20cropped.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/Boheme%20poster%20cropped.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 311,
+            "height": 467
+          },
+          "tags": [
+            "jpeg",
+            "opera-boheme"
+          ],
+          "captured_at": null,
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_85c71371",
+          "type": "image",
+          "title": "Boheme2012Postcard",
+          "url": "https://www.reginaopera.org/images/Boheme2012Postcard.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/Boheme2012Postcard.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 653,
+            "height": 422
+          },
+          "tags": [
+            "jpeg",
+            "opera-boheme",
+            "postcard"
+          ],
+          "captured_at": "2012-01-01T00:00:00+00:00",
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_8e42ce76",
+          "type": "image",
+          "title": "Boheme 2012 Act1 Noggle Boley photoSchowerer",
+          "url": "https://www.reginaopera.org/images/Boheme_2012_Act1_Noggle_Boley_photoSchowerer.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/Boheme_2012_Act1_Noggle_Boley_photoSchowerer.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 300,
+            "height": 237
+          },
+          "tags": [
+            "jpeg",
+            "opera-boheme",
+            "photograph"
+          ],
+          "captured_at": "2012-01-01T00:00:00+00:00",
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_a92863b8",
+          "type": "image",
+          "title": "Boheme 2012 Act2 supertitle",
+          "url": "https://www.reginaopera.org/images/Boheme_2012_Act2_supertitle.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/Boheme_2012_Act2_supertitle.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 600,
+            "height": 394
+          },
+          "tags": [
+            "jpeg",
+            "opera-boheme"
+          ],
+          "captured_at": "2012-01-01T00:00:00+00:00",
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_dcf0b18f",
+          "type": "image",
+          "title": "Boheme 2012 Act4 Noggle Boley photoSchowerer",
+          "url": "https://www.reginaopera.org/images/Boheme_2012_Act4_Noggle_Boley_photoSchowerer.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/Boheme_2012_Act4_Noggle_Boley_photoSchowerer.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 300,
+            "height": 237
+          },
+          "tags": [
+            "jpeg",
+            "opera-boheme",
+            "photograph"
+          ],
+          "captured_at": "2012-01-01T00:00:00+00:00",
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_a5e1e3cc",
+          "type": "image",
+          "title": "Bohemians Flores Heo Kim Jo",
+          "url": "https://www.reginaopera.org/images/Bohemians_Flores_Heo_Kim_Jo.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/Bohemians_Flores_Heo_Kim_Jo.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 500,
+            "height": 233
+          },
+          "tags": [
+            "jpeg"
+          ],
+          "captured_at": null,
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_42201d27",
+          "type": "image",
+          "title": "BostonMapCropped",
+          "url": "https://www.reginaopera.org/images/BostonMapCropped.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/BostonMapCropped.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 386,
+            "height": 400
+          },
+          "tags": [
+            "map",
+            "jpeg"
+          ],
+          "captured_at": null,
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_777ab14e",
+          "type": "image",
+          "title": "ButterflyRicordiPoster",
+          "url": "https://www.reginaopera.org/images/ButterflyRicordiPoster.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/ButterflyRicordiPoster.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 284,
+            "height": 400
+          },
+          "tags": [
+            "jpeg",
+            "opera-butterfly"
+          ],
+          "captured_at": null,
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_64828925",
+          "type": "image",
+          "title": "Carmen 11 16 2019 dress   Steven Pisano",
+          "url": "https://www.reginaopera.org/images/Carmen%2011-16-2019%20dress%20-%20Steven%20Pisano.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/Carmen%2011-16-2019%20dress%20-%20Steven%20Pisano.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 636,
+            "height": 800
+          },
+          "tags": [
+            "jpeg",
+            "opera-carmen"
+          ],
+          "captured_at": "2011-01-01T00:00:00+00:00",
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_ebddbad5",
+          "type": "image",
+          "title": "Carmen 11 17 2019 dress   photo by Marianna Coleman",
+          "url": "https://www.reginaopera.org/images/Carmen%2011-17-2019%20dress%20-%20photo%20by%20Marianna%20Coleman.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/Carmen%2011-17-2019%20dress%20-%20photo%20by%20Marianna%20Coleman.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 640,
+            "height": 800
+          },
+          "tags": [
+            "jpeg",
+            "opera-carmen",
+            "photograph"
+          ],
+          "captured_at": "2011-01-01T00:00:00+00:00",
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_284a05a",
+          "type": "image",
+          "title": "Carmen Score Cover revised",
+          "url": "https://www.reginaopera.org/images/Carmen%20Score%20Cover%20revised.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/Carmen%20Score%20Cover%20revised.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 203,
+            "height": 300
+          },
+          "tags": [
+            "jpeg",
+            "score",
+            "opera-carmen",
+            "cover"
+          ],
+          "captured_at": null,
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_3e70bccc",
+          "type": "image",
+          "title": "Carmen2015Postcard",
+          "url": "https://www.reginaopera.org/images/Carmen2015Postcard.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/Carmen2015Postcard.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 600,
+            "height": 391
+          },
+          "tags": [
+            "jpeg",
+            "postcard",
+            "opera-carmen"
+          ],
+          "captured_at": "2015-01-01T00:00:00+00:00",
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_3b05f77b",
+          "type": "image",
+          "title": "Carmen2015Postcardsm",
+          "url": "https://www.reginaopera.org/images/Carmen2015Postcardsm.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/Carmen2015Postcardsm.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 400,
+            "height": 260
+          },
+          "tags": [
+            "jpeg",
+            "postcard",
+            "opera-carmen"
+          ],
+          "captured_at": "2015-01-01T00:00:00+00:00",
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_29a7220f",
+          "type": "image",
+          "title": "ChelseaOperalogo gold",
+          "url": "https://www.reginaopera.org/images/ChelseaOperalogo_gold.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/ChelseaOperalogo_gold.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 184,
+            "height": 204
+          },
+          "tags": [
+            "logo",
+            "jpeg"
+          ],
+          "captured_at": null,
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_5ce24c20",
+          "type": "image",
+          "title": "Citizens Philanthropic Logo bw resized",
+          "url": "https://www.reginaopera.org/images/Citizens%20Philanthropic%20Logo%20bw%20resized.png",
+          "thumbnail_url": "https://www.reginaopera.org/images/Citizens%20Philanthropic%20Logo%20bw%20resized.png",
+          "mime_type": "image/png",
+          "dimensions": {
+            "width": 200,
+            "height": 58
+          },
+          "tags": [
+            "logo",
+            "png"
+          ],
+          "captured_at": null,
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_d019e8f3",
+          "type": "image",
+          "title": "December 6 2021 Hadassah Concert program & bios 1",
+          "url": "https://www.reginaopera.org/images/December%206%202021%20Hadassah%20Concert%20program%20%26%20bios-1.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/December%206%202021%20Hadassah%20Concert%20program%20%26%20bios-1.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 2452,
+            "height": 2989
+          },
+          "tags": [
+            "concert",
+            "jpeg",
+            "program"
+          ],
+          "captured_at": "2020-01-01T00:00:00+00:00",
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_98b5fb32",
+          "type": "image",
+          "title": "Destination Brooklyn 2022  3 Logos",
+          "url": "https://www.reginaopera.org/images/Destination%20Brooklyn%202022-%203%20Logos.jpeg",
+          "thumbnail_url": "https://www.reginaopera.org/images/Destination%20Brooklyn%202022-%203%20Logos.jpeg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 320,
+            "height": 99
+          },
+          "tags": [
+            "logo",
+            "jpeg"
+          ],
+          "captured_at": "2020-01-01T00:00:00+00:00",
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_1cf9f323",
+          "type": "image",
+          "title": "Dilara Unsal   2021 photo",
+          "url": "https://www.reginaopera.org/images/Dilara%20Unsal%20-%202021%20photo.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/Dilara%20Unsal%20-%202021%20photo.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 331,
+            "height": 373
+          },
+          "tags": [
+            "jpeg",
+            "photograph"
+          ],
+          "captured_at": "2020-01-01T00:00:00+00:00",
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_fbaf0772",
+          "type": "image",
+          "title": "Dime Best Of Brooklyn Logo Retna",
+          "url": "https://www.reginaopera.org/images/Dime-Best-Of-Brooklyn-Logo-Retna.png",
+          "thumbnail_url": "https://www.reginaopera.org/images/Dime-Best-Of-Brooklyn-Logo-Retna.png",
+          "mime_type": "image/png",
+          "dimensions": {
+            "width": 400,
+            "height": 200
+          },
+          "tags": [
+            "logo",
+            "png"
+          ],
+          "captured_at": null,
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_30988843",
+          "type": "image",
+          "title": "Don G 2016 cover image",
+          "url": "https://www.reginaopera.org/images/Don%20G%202016%20cover%20image.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/Don%20G%202016%20cover%20image.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 400,
+            "height": 349
+          },
+          "tags": [
+            "jpeg",
+            "cover"
+          ],
+          "captured_at": "2020-01-01T00:00:00+00:00",
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_b407ee34",
+          "type": "image",
+          "title": "Don Giovanni 2016 Postcard Front",
+          "url": "https://www.reginaopera.org/images/Don%20Giovanni%202016%20Postcard%20Front.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/Don%20Giovanni%202016%20Postcard%20Front.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 450,
+            "height": 292
+          },
+          "tags": [
+            "jpeg",
+            "opera-giovanni",
+            "postcard"
+          ],
+          "captured_at": "2020-01-01T00:00:00+00:00",
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_3dd0ddcb",
+          "type": "image",
+          "title": "DonGiovanniFirstEditionCover",
+          "url": "https://www.reginaopera.org/images/DonGiovanniFirstEditionCover_cropped_resized.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/DonGiovanniFirstEditionCover_cropped_resized.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 364,
+            "height": 400
+          },
+          "tags": [
+            "jpeg",
+            "opera-giovanni",
+            "cover"
+          ],
+          "captured_at": null,
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_9e5d9174",
+          "type": "image",
+          "title": "Donate Now",
+          "url": "https://www.reginaopera.org/images/Donate_Now_sm.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/Donate_Now_sm.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 79,
+            "height": 30
+          },
+          "tags": [
+            "icon",
+            "jpeg"
+          ],
+          "captured_at": null,
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_bac63931",
+          "type": "image",
+          "title": "Donor Logo Strip 2019",
+          "url": "https://www.reginaopera.org/images/Donor%20Logo%20Strip%202019.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/Donor%20Logo%20Strip%202019.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 700,
+            "height": 66
+          },
+          "tags": [
+            "logo",
+            "donor",
+            "jpeg",
+            "photo-strip"
+          ],
+          "captured_at": "2020-01-01T00:00:00+00:00",
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_4192234f",
+          "type": "image",
+          "title": "Donor Logo Strip 2023",
+          "url": "https://www.reginaopera.org/images/Donor%20Logo%20Strip%202023.png",
+          "thumbnail_url": "https://www.reginaopera.org/images/Donor%20Logo%20Strip%202023.png",
+          "mime_type": "image/png",
+          "dimensions": {
+            "width": 683,
+            "height": 65
+          },
+          "tags": [
+            "logo",
+            "donor",
+            "png",
+            "photo-strip"
+          ],
+          "captured_at": "2020-01-01T00:00:00+00:00",
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_67b6d9d8",
+          "type": "image",
+          "title": "DonorLogoStripSept2014",
+          "url": "https://www.reginaopera.org/images/DonorLogoStripSept2014.png",
+          "thumbnail_url": "https://www.reginaopera.org/images/DonorLogoStripSept2014.png",
+          "mime_type": "image/png",
+          "dimensions": {
+            "width": 800,
+            "height": 80
+          },
+          "tags": [
+            "logo",
+            "donor",
+            "png",
+            "photo-strip"
+          ],
+          "captured_at": "2014-01-01T00:00:00+00:00",
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_2ae5cd74",
+          "type": "image",
+          "title": "Elixir 2017 Graphic",
+          "url": "https://www.reginaopera.org/images/Elixir%202017%20Graphic.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/Elixir%202017%20Graphic.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 400,
+            "height": 375
+          },
+          "tags": [
+            "jpeg",
+            "opera-elixir"
+          ],
+          "captured_at": "2020-01-01T00:00:00+00:00",
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_43e9de04",
+          "type": "image",
+          "title": "Elixir 2017 Postcard Front resized",
+          "url": "https://www.reginaopera.org/images/Elixir%202017%20Postcard%20Front%20resized.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/Elixir%202017%20Postcard%20Front%20resized.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 600,
+            "height": 392
+          },
+          "tags": [
+            "jpeg",
+            "opera-elixir",
+            "postcard"
+          ],
+          "captured_at": "2020-01-01T00:00:00+00:00",
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_b97254b",
+          "type": "image",
+          "title": "Figaro 2013 Postcard",
+          "url": "https://www.reginaopera.org/images/Figaro%202013%20Postcard.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/Figaro%202013%20Postcard.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 1275,
+            "height": 825
+          },
+          "tags": [
+            "jpeg",
+            "postcard",
+            "opera-figaro"
+          ],
+          "captured_at": "2020-01-01T00:00:00+00:00",
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_fb83309b",
+          "type": "image",
+          "title": "Gcmenotti",
+          "url": "https://www.reginaopera.org/images/Gcmenotti.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/Gcmenotti.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 272,
+            "height": 406
+          },
+          "tags": [
+            "jpeg"
+          ],
+          "captured_at": null,
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_760d9fed",
+          "type": "image",
+          "title": "HG postcard front revised",
+          "url": "https://www.reginaopera.org/images/HG%20postcard%20front%20revised.png",
+          "thumbnail_url": "https://www.reginaopera.org/images/HG%20postcard%20front%20revised.png",
+          "mime_type": "image/png",
+          "dimensions": {
+            "width": 800,
+            "height": 525
+          },
+          "tags": [
+            "png",
+            "postcard"
+          ],
+          "captured_at": null,
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_518cdc9e",
+          "type": "image",
+          "title": "HGOldScoreCover",
+          "url": "https://www.reginaopera.org/images/HGOldScoreCover_cropped.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/HGOldScoreCover_cropped.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 300,
+            "height": 396
+          },
+          "tags": [
+            "jpeg",
+            "score",
+            "cover"
+          ],
+          "captured_at": null,
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_f77b6d66",
+          "type": "image",
+          "title": "Humperdinck Postcard 1910",
+          "url": "https://www.reginaopera.org/images/Humperdinck_Postcard-1910_cropped.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/Humperdinck_Postcard-1910_cropped.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 300,
+            "height": 417
+          },
+          "tags": [
+            "jpeg",
+            "postcard"
+          ],
+          "captured_at": "1910-01-01T00:00:00+00:00",
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_e6327fad",
+          "type": "image",
+          "title": "IMG 3760",
+          "url": "https://www.reginaopera.org/images/IMG_3760.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/IMG_3760.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 300,
+            "height": 225
+          },
+          "tags": [
+            "jpeg"
+          ],
+          "captured_at": "3760-01-01T00:00:00+00:00",
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_889c0585",
+          "type": "image",
+          "title": "IMG 3761",
+          "url": "https://www.reginaopera.org/images/IMG_3761.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/IMG_3761.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 300,
+            "height": 225
+          },
+          "tags": [
+            "jpeg"
+          ],
+          "captured_at": "3761-01-01T00:00:00+00:00",
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_87d86c4d",
+          "type": "image",
+          "title": "IMG 3763",
+          "url": "https://www.reginaopera.org/images/IMG_3763.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/IMG_3763.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 300,
+            "height": 225
+          },
+          "tags": [
+            "jpeg"
+          ],
+          "captured_at": "3763-01-01T00:00:00+00:00",
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_7b06ad64",
+          "type": "image",
+          "title": "IMG 3766",
+          "url": "https://www.reginaopera.org/images/IMG_3766.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/IMG_3766.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 300,
+            "height": 225
+          },
+          "tags": [
+            "jpeg"
+          ],
+          "captured_at": "3766-01-01T00:00:00+00:00",
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_28f25208",
+          "type": "image",
+          "title": "IMG 3768",
+          "url": "https://www.reginaopera.org/images/IMG_3768.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/IMG_3768.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 300,
+            "height": 225
+          },
+          "tags": [
+            "jpeg"
+          ],
+          "captured_at": "3768-01-01T00:00:00+00:00",
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_8d25dbff",
+          "type": "image",
+          "title": "IMG 3770",
+          "url": "https://www.reginaopera.org/images/IMG_3770.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/IMG_3770.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 300,
+            "height": 225
+          },
+          "tags": [
+            "jpeg"
+          ],
+          "captured_at": "3770-01-01T00:00:00+00:00",
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_c1f381f8",
+          "type": "image",
+          "title": "IMG 3773",
+          "url": "https://www.reginaopera.org/images/IMG_3773.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/IMG_3773.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 300,
+            "height": 225
+          },
+          "tags": [
+            "jpeg"
+          ],
+          "captured_at": "3773-01-01T00:00:00+00:00",
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_ebb7da9e",
+          "type": "image",
+          "title": "IMG 3775",
+          "url": "https://www.reginaopera.org/images/IMG_3775.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/IMG_3775.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 300,
+            "height": 225
+          },
+          "tags": [
+            "jpeg"
+          ],
+          "captured_at": "3775-01-01T00:00:00+00:00",
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_310a95f6",
+          "type": "image",
+          "title": "Instagram Glyph Gradient small white fill",
+          "url": "https://www.reginaopera.org/images/Instagram_Glyph_Gradient%20small%20white%20fill.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/Instagram_Glyph_Gradient%20small%20white%20fill.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 30,
+            "height": 30
+          },
+          "tags": [
+            "icon",
+            "jpeg"
+          ],
+          "captured_at": null,
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_a28881cb",
+          "type": "image",
+          "title": "International Disabled Symbol",
+          "url": "https://www.reginaopera.org/images/International%20Disabled%20Symbol.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/International%20Disabled%20Symbol.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 72,
+            "height": 72
+          },
+          "tags": [
+            "icon",
+            "jpeg"
+          ],
+          "captured_at": null,
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_2a394ed",
+          "type": "image",
+          "title": "Lindell Carter   Headshot   Feb 2017(1)",
+          "url": "https://www.reginaopera.org/images/Lindell%20Carter%20-%20Headshot%20-%20Feb%202017%281%29.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/Lindell%20Carter%20-%20Headshot%20-%20Feb%202017%281%29.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 300,
+            "height": 373
+          },
+          "tags": [
+            "portrait",
+            "jpeg"
+          ],
+          "captured_at": "2020-01-01T00:00:00+00:00",
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_72ec3e4d",
+          "type": "image",
+          "title": "Lucia Graphic",
+          "url": "https://www.reginaopera.org/images/Lucia%20Graphic.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/Lucia%20Graphic.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 340,
+            "height": 414
+          },
+          "tags": [
+            "jpeg",
+            "opera-lucia"
+          ],
+          "captured_at": null,
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_e53580b0",
+          "type": "image",
+          "title": "Lucia2016PostcardFront",
+          "url": "https://www.reginaopera.org/images/Lucia2016PostcardFront_sm.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/Lucia2016PostcardFront_sm.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 350,
+            "height": 535
+          },
+          "tags": [
+            "jpeg",
+            "opera-lucia",
+            "postcard"
+          ],
+          "captured_at": "2016-01-01T00:00:00+00:00",
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_5deb778b",
+          "type": "image",
+          "title": "MMNY Logo2 inverted",
+          "url": "https://www.reginaopera.org/images/MMNY-Logo2_inverted.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/MMNY-Logo2_inverted.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 805,
+            "height": 204
+          },
+          "tags": [
+            "logo",
+            "jpeg"
+          ],
+          "captured_at": null,
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_c6342c20",
+          "type": "image",
+          "title": "MMNY Logo2 inverted",
+          "url": "https://www.reginaopera.org/images/MMNY-Logo2_inverted_resized.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/MMNY-Logo2_inverted_resized.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 500,
+            "height": 126
+          },
+          "tags": [
+            "logo",
+            "jpeg"
+          ],
+          "captured_at": null,
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_537f805a",
+          "type": "image",
+          "title": "ManonLescautPostcardFront",
+          "url": "https://www.reginaopera.org/images/ManonLescautPostcardFront.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/ManonLescautPostcardFront.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 400,
+            "height": 613
+          },
+          "tags": [
+            "jpeg",
+            "opera-manon",
+            "postcard"
+          ],
+          "captured_at": null,
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_a87efd77",
+          "type": "image",
+          "title": "Mascagni",
+          "url": "https://www.reginaopera.org/images/Mascagni.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/Mascagni.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 300,
+            "height": 420
+          },
+          "tags": [
+            "jpeg"
+          ],
+          "captured_at": null,
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_10f802bf",
+          "type": "image",
+          "title": "Menotti 2022 Program Cover",
+          "url": "https://www.reginaopera.org/images/Menotti%202022%20Program%20Cover.png",
+          "thumbnail_url": "https://www.reginaopera.org/images/Menotti%202022%20Program%20Cover.png",
+          "mime_type": "image/png",
+          "dimensions": {
+            "width": 700,
+            "height": 346
+          },
+          "tags": [
+            "png",
+            "program",
+            "cover"
+          ],
+          "captured_at": "2020-01-01T00:00:00+00:00",
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_d51c2dc9",
+          "type": "image",
+          "title": "MerryWidowGraphic",
+          "url": "https://www.reginaopera.org/images/MerryWidowGraphic.png",
+          "thumbnail_url": "https://www.reginaopera.org/images/MerryWidowGraphic.png",
+          "mime_type": "image/png",
+          "dimensions": {
+            "width": 400,
+            "height": 396
+          },
+          "tags": [
+            "opera-merrywidow",
+            "png"
+          ],
+          "captured_at": null,
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_7967d106",
+          "type": "image",
+          "title": "Mimi dying Boheme 2022 Pisano",
+          "url": "https://www.reginaopera.org/images/Mimi%20dying%20Boheme%202022%20Pisano.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/Mimi%20dying%20Boheme%202022%20Pisano.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 500,
+            "height": 333
+          },
+          "tags": [
+            "jpeg",
+            "opera-boheme"
+          ],
+          "captured_at": "2020-01-01T00:00:00+00:00",
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_48835edd",
+          "type": "image",
+          "title": "Mom ReginaOperaLucia c1985",
+          "url": "https://www.reginaopera.org/images/Mom_ReginaOperaLucia_c1985.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/Mom_ReginaOperaLucia_c1985.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 600,
+            "height": 423
+          },
+          "tags": [
+            "jpeg",
+            "opera-lucia"
+          ],
+          "captured_at": "1985-01-01T00:00:00+00:00",
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_9dba624b",
+          "type": "image",
+          "title": "MuseScore 4 voice tools",
+          "url": "https://www.reginaopera.org/images/MuseScore%204%20voice%20tools.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/MuseScore%204%20voice%20tools.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 127,
+            "height": 74
+          },
+          "tags": [
+            "jpeg",
+            "score"
+          ],
+          "captured_at": null,
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_e8a99404",
+          "type": "image",
+          "title": "NYOA 2021",
+          "url": "https://www.reginaopera.org/images/NYOA_2021.png",
+          "thumbnail_url": "https://www.reginaopera.org/images/NYOA_2021.png",
+          "mime_type": "image/png",
+          "dimensions": {
+            "width": 379,
+            "height": 140
+          },
+          "tags": [
+            "png",
+            "festival"
+          ],
+          "captured_at": "2021-01-01T00:00:00+00:00",
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_abd3e34a",
+          "type": "image",
+          "title": "NYOA logo",
+          "url": "https://www.reginaopera.org/images/NYOA_logo_sm.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/NYOA_logo_sm.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 68,
+            "height": 30
+          },
+          "tags": [
+            "logo",
+            "icon",
+            "jpeg",
+            "festival"
+          ],
+          "captured_at": null,
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_5a1da7b1",
+          "type": "image",
+          "title": "NYOF Event",
+          "url": "https://www.reginaopera.org/images/NYOF_Event.png",
+          "thumbnail_url": "https://www.reginaopera.org/images/NYOF_Event.png",
+          "mime_type": "image/png",
+          "dimensions": {
+            "width": 90,
+            "height": 75
+          },
+          "tags": [
+            "icon",
+            "png",
+            "festival"
+          ],
+          "captured_at": null,
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_c93fe45c",
+          "type": "image",
+          "title": "NYOF Event 2017 Light Color",
+          "url": "https://www.reginaopera.org/images/NYOF_Event_2017_Light_Color.png",
+          "thumbnail_url": "https://www.reginaopera.org/images/NYOF_Event_2017_Light_Color.png",
+          "mime_type": "image/png",
+          "dimensions": {
+            "width": 78,
+            "height": 65
+          },
+          "tags": [
+            "icon",
+            "png",
+            "festival"
+          ],
+          "captured_at": "2017-01-01T00:00:00+00:00",
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_891d4d65",
+          "type": "image",
+          "title": "NYOFest COLOR ON LIGHT web",
+          "url": "https://www.reginaopera.org/images/NYOFest_COLOR_ON_LIGHT_web.png",
+          "thumbnail_url": "https://www.reginaopera.org/images/NYOFest_COLOR_ON_LIGHT_web.png",
+          "mime_type": "image/png",
+          "dimensions": {
+            "width": 150,
+            "height": 58
+          },
+          "tags": [
+            "png",
+            "festival"
+          ],
+          "captured_at": null,
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_20382299",
+          "type": "image",
+          "title": "NYOperaFest2022",
+          "url": "https://www.reginaopera.org/images/NYOperaFest2022_sm.png",
+          "thumbnail_url": "https://www.reginaopera.org/images/NYOperaFest2022_sm.png",
+          "mime_type": "image/png",
+          "dimensions": {
+            "width": 100,
+            "height": 99
+          },
+          "tags": [
+            "png"
+          ],
+          "captured_at": "2022-01-01T00:00:00+00:00",
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_c5497542",
+          "type": "image",
+          "title": "NYVirtualOperaFest logo",
+          "url": "https://www.reginaopera.org/images/NYVirtualOperaFest-logo.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/NYVirtualOperaFest-logo.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 300,
+            "height": 78
+          },
+          "tags": [
+            "logo",
+            "jpeg"
+          ],
+          "captured_at": null,
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_cb5d9aee",
+          "type": "image",
+          "title": "OLPH map 2022",
+          "url": "https://www.reginaopera.org/images/OLPH%20map%202022.png",
+          "thumbnail_url": "https://www.reginaopera.org/images/OLPH%20map%202022.png",
+          "mime_type": "image/png",
+          "dimensions": {
+            "width": 441,
+            "height": 452
+          },
+          "tags": [
+            "map",
+            "png"
+          ],
+          "captured_at": "2020-01-01T00:00:00+00:00",
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_bb881ecd",
+          "type": "image",
+          "title": "OLPH 01 300",
+          "url": "https://www.reginaopera.org/images/OLPH_01_300.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/OLPH_01_300.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 300,
+            "height": 199
+          },
+          "tags": [
+            "jpeg"
+          ],
+          "captured_at": null,
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_10d77ba2",
+          "type": "image",
+          "title": "OLPH 01 500",
+          "url": "https://www.reginaopera.org/images/OLPH_01_500.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/OLPH_01_500.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 500,
+            "height": 333
+          },
+          "tags": [
+            "jpeg"
+          ],
+          "captured_at": null,
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_22ad6e6c",
+          "type": "image",
+          "title": "OLPH 02 500",
+          "url": "https://www.reginaopera.org/images/OLPH_02_500.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/OLPH_02_500.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 500,
+            "height": 333
+          },
+          "tags": [
+            "jpeg"
+          ],
+          "captured_at": null,
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_7060075f",
+          "type": "image",
+          "title": "Pagliacci 2014 Postcard Front",
+          "url": "https://www.reginaopera.org/images/Pagliacci%202014%20Postcard%20Front.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/Pagliacci%202014%20Postcard%20Front.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 300,
+            "height": 463
+          },
+          "tags": [
+            "opera-pagliacci",
+            "jpeg",
+            "postcard"
+          ],
+          "captured_at": "2020-01-01T00:00:00+00:00",
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_fa45e0e9",
+          "type": "image",
+          "title": "Phyllis Falletta cropped",
+          "url": "https://www.reginaopera.org/images/Phyllis%20Falletta%20cropped.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/Phyllis%20Falletta%20cropped.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 400,
+            "height": 504
+          },
+          "tags": [
+            "jpeg"
+          ],
+          "captured_at": null,
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_76d3b373",
+          "type": "image",
+          "title": "Regina Logo HiRes White Small",
+          "url": "https://www.reginaopera.org/images/Regina-Logo-HiRes-White-Small.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/Regina-Logo-HiRes-White-Small.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 300,
+            "height": 119
+          },
+          "tags": [
+            "logo",
+            "jpeg"
+          ],
+          "captured_at": null,
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_f7076f2b",
+          "type": "image",
+          "title": "ReginaMontage",
+          "url": "https://www.reginaopera.org/images/ReginaMontage.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/ReginaMontage.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 800,
+            "height": 200
+          },
+          "tags": [
+            "jpeg"
+          ],
+          "captured_at": null,
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_289d10f",
+          "type": "image",
+          "title": "Rigoletto 2014 Postcard Front",
+          "url": "https://www.reginaopera.org/images/Rigoletto%202014%20Postcard%20Front.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/Rigoletto%202014%20Postcard%20Front.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 455,
+            "height": 700
+          },
+          "tags": [
+            "opera-rigoletto",
+            "jpeg",
+            "postcard"
+          ],
+          "captured_at": "2020-01-01T00:00:00+00:00",
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_851789af",
+          "type": "image",
+          "title": "Rigoletto 5 17 2014 HakjoonKim",
+          "url": "https://www.reginaopera.org/images/Rigoletto_5-17-2014_HakjoonKim_sm.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/Rigoletto_5-17-2014_HakjoonKim_sm.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 500,
+            "height": 402
+          },
+          "tags": [
+            "opera-rigoletto",
+            "jpeg"
+          ],
+          "captured_at": "2014-01-01T00:00:00+00:00",
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_1b155392",
+          "type": "image",
+          "title": "Schicchi score cover",
+          "url": "https://www.reginaopera.org/images/Schicchi%20score%20cover.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/Schicchi%20score%20cover.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 198,
+            "height": 300
+          },
+          "tags": [
+            "jpeg",
+            "score",
+            "cover"
+          ],
+          "captured_at": null,
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_b374443d",
+          "type": "image",
+          "title": "ServaSuorPostcardFront",
+          "url": "https://www.reginaopera.org/images/ServaSuorPostcardFront.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/ServaSuorPostcardFront.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 600,
+            "height": 388
+          },
+          "tags": [
+            "jpeg",
+            "opera-serva",
+            "postcard",
+            "opera-suor"
+          ],
+          "captured_at": null,
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_ffb97e12",
+          "type": "image",
+          "title": "SevilleMapCropped",
+          "url": "https://www.reginaopera.org/images/SevilleMapCropped.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/SevilleMapCropped.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 387,
+            "height": 400
+          },
+          "tags": [
+            "map",
+            "jpeg"
+          ],
+          "captured_at": null,
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_c57e7d20",
+          "type": "image",
+          "title": "Sigmund Romberg 1949",
+          "url": "https://www.reginaopera.org/images/Sigmund_Romberg_1949.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/Sigmund_Romberg_1949.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 311,
+            "height": 316
+          },
+          "tags": [
+            "jpeg"
+          ],
+          "captured_at": "1949-01-01T00:00:00+00:00",
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_ea992a52",
+          "type": "image",
+          "title": "Student Prince program graphic",
+          "url": "https://www.reginaopera.org/images/Student%20Prince%20program%20graphic.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/Student%20Prince%20program%20graphic.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 500,
+            "height": 286
+          },
+          "tags": [
+            "jpeg",
+            "program",
+            "opera-studentprince"
+          ],
+          "captured_at": null,
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_cda4725",
+          "type": "image",
+          "title": "Tosca 2024 postcard front cropped",
+          "url": "https://www.reginaopera.org/images/Tosca%202024%20postcard%20front%20cropped.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/Tosca%202024%20postcard%20front%20cropped.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 500,
+            "height": 280
+          },
+          "tags": [
+            "opera-tosca",
+            "jpeg",
+            "postcard"
+          ],
+          "captured_at": "2020-01-01T00:00:00+00:00",
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_c0cf66f",
+          "type": "image",
+          "title": "ToscaFirstEditionScoreCover",
+          "url": "https://www.reginaopera.org/images/ToscaFirstEditionScoreCover.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/ToscaFirstEditionScoreCover.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 270,
+            "height": 400
+          },
+          "tags": [
+            "jpeg",
+            "score",
+            "opera-tosca",
+            "cover"
+          ],
+          "captured_at": null,
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_5fbd4209",
+          "type": "image",
+          "title": "Tosca 2010 curtain",
+          "url": "https://www.reginaopera.org/images/Tosca_2010_curtain.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/Tosca_2010_curtain.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 600,
+            "height": 441
+          },
+          "tags": [
+            "jpeg",
+            "opera-tosca"
+          ],
+          "captured_at": "2010-01-01T00:00:00+00:00",
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_18e8e65b",
+          "type": "image",
+          "title": "Tosca Act2 11 21 2010 photobySchowerer",
+          "url": "https://www.reginaopera.org/images/Tosca_Act2_11-21-2010_photobySchowerer.JPG",
+          "thumbnail_url": "https://www.reginaopera.org/images/Tosca_Act2_11-21-2010_photobySchowerer.JPG",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 800,
+            "height": 531
+          },
+          "tags": [
+            "jpeg",
+            "opera-tosca",
+            "photograph"
+          ],
+          "captured_at": "2010-01-01T00:00:00+00:00",
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_eb854ce7",
+          "type": "image",
+          "title": "Traviata2013PostcardImage",
+          "url": "https://www.reginaopera.org/images/Traviata2013PostcardImage.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/Traviata2013PostcardImage.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 435,
+            "height": 644
+          },
+          "tags": [
+            "opera-traviata",
+            "jpeg",
+            "postcard"
+          ],
+          "captured_at": "2013-01-01T00:00:00+00:00",
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_f96ef6ce",
+          "type": "image",
+          "title": "TraviataRicordiScoreCover",
+          "url": "https://www.reginaopera.org/images/TraviataRicordiScoreCover_resized.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/TraviataRicordiScoreCover_resized.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 286,
+            "height": 400
+          },
+          "tags": [
+            "opera-traviata",
+            "jpeg",
+            "score",
+            "cover"
+          ],
+          "captured_at": null,
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_627a2234",
+          "type": "image",
+          "title": "Traviata Act1 regina 6 1 13 015 photobySchowerer",
+          "url": "https://www.reginaopera.org/images/Traviata_Act1_regina%206-1-13%20015_photobySchowerer_600px.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/Traviata_Act1_regina%206-1-13%20015_photobySchowerer_600px.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 600,
+            "height": 397
+          },
+          "tags": [
+            "opera-traviata",
+            "jpeg",
+            "photograph"
+          ],
+          "captured_at": "2001-01-01T00:00:00+00:00",
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_4c135fcd",
+          "type": "image",
+          "title": "Traviata Act1 regina 6 1 13 015 photobySchowerer",
+          "url": "https://www.reginaopera.org/images/Traviata_Act1_regina%206-1-13%20015_photobySchowerer_700px.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/Traviata_Act1_regina%206-1-13%20015_photobySchowerer_700px.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 700,
+            "height": 464
+          },
+          "tags": [
+            "opera-traviata",
+            "jpeg",
+            "photograph"
+          ],
+          "captured_at": "2001-01-01T00:00:00+00:00",
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_3fb8d682",
+          "type": "image",
+          "title": "TrovatoreScoreCover",
+          "url": "https://www.reginaopera.org/images/TrovatoreScoreCover_cropped.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/TrovatoreScoreCover_cropped.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 300,
+            "height": 420
+          },
+          "tags": [
+            "opera-trovatore",
+            "jpeg",
+            "score",
+            "cover"
+          ],
+          "captured_at": null,
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_4a1dbebf",
+          "type": "image",
+          "title": "Turandot Score Cover",
+          "url": "https://www.reginaopera.org/images/Turandot%20Score%20Cover.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/Turandot%20Score%20Cover.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 207,
+            "height": 300
+          },
+          "tags": [
+            "jpeg",
+            "opera-turandot",
+            "score",
+            "cover"
+          ],
+          "captured_at": null,
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_a4e76f32",
+          "type": "image",
+          "title": "WNYCStarsm",
+          "url": "https://www.reginaopera.org/images/WNYCStarsm.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/WNYCStarsm.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 118,
+            "height": 118
+          },
+          "tags": [
+            "jpeg"
+          ],
+          "captured_at": null,
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_f299548b",
+          "type": "image",
+          "title": "X logo white on black nontransparent",
+          "url": "https://www.reginaopera.org/images/X%20logo%20white%20on%20black%20nontransparent.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/X%20logo%20white%20on%20black%20nontransparent.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 32,
+            "height": 30
+          },
+          "tags": [
+            "logo",
+            "icon",
+            "jpeg"
+          ],
+          "captured_at": null,
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_e96223f0",
+          "type": "image",
+          "title": "act1",
+          "url": "https://www.reginaopera.org/images/act1.gif",
+          "thumbnail_url": "https://www.reginaopera.org/images/act1.gif",
+          "mime_type": "image/gif",
+          "dimensions": {
+            "width": 217,
+            "height": 305
+          },
+          "tags": [
+            "gif"
+          ],
+          "captured_at": null,
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_9ea69787",
+          "type": "image",
+          "title": "act2",
+          "url": "https://www.reginaopera.org/images/act2.gif",
+          "thumbnail_url": "https://www.reginaopera.org/images/act2.gif",
+          "mime_type": "image/gif",
+          "dimensions": {
+            "width": 263,
+            "height": 382
+          },
+          "tags": [
+            "gif"
+          ],
+          "captured_at": null,
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_6da82035",
+          "type": "image",
+          "title": "alex g",
+          "url": "https://www.reginaopera.org/images/alex_g.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/alex_g.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 894,
+            "height": 1409
+          },
+          "tags": [
+            "jpeg"
+          ],
+          "captured_at": null,
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_3e4bae58",
+          "type": "image",
+          "title": "benucci",
+          "url": "https://www.reginaopera.org/images/benucci.gif",
+          "thumbnail_url": "https://www.reginaopera.org/images/benucci.gif",
+          "mime_type": "image/gif",
+          "dimensions": {
+            "width": 166,
+            "height": 200
+          },
+          "tags": [
+            "gif"
+          ],
+          "captured_at": null,
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_5e6633fb",
+          "type": "image",
+          "title": "bestOfBrooklyn 2026 Winners Logo",
+          "url": "https://www.reginaopera.org/images/bestOfBrooklyn_2026_Winners_Logo.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/bestOfBrooklyn_2026_Winners_Logo.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 500,
+            "height": 375
+          },
+          "tags": [
+            "logo",
+            "jpeg"
+          ],
+          "captured_at": "2026-01-01T00:00:00+00:00",
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_37866a9a",
+          "type": "image",
+          "title": "bizet",
+          "url": "https://www.reginaopera.org/images/bizet.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/bizet.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 283,
+            "height": 392
+          },
+          "tags": [
+            "jpeg"
+          ],
+          "captured_at": null,
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_c7544139",
+          "type": "image",
+          "title": "bobk 21 nomlogo",
+          "url": "https://www.reginaopera.org/images/bobk-21-nomlogo.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/bobk-21-nomlogo.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 500,
+            "height": 378
+          },
+          "tags": [
+            "logo",
+            "jpeg"
+          ],
+          "captured_at": null,
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_b48dab5e",
+          "type": "image",
+          "title": "boheme1",
+          "url": "https://www.reginaopera.org/images/boheme1.gif",
+          "thumbnail_url": "https://www.reginaopera.org/images/boheme1.gif",
+          "mime_type": "image/gif",
+          "dimensions": {
+            "width": 300,
+            "height": 211
+          },
+          "tags": [
+            "gif",
+            "opera-boheme"
+          ],
+          "captured_at": null,
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_4348b0c2",
+          "type": "image",
+          "title": "boheme4",
+          "url": "https://www.reginaopera.org/images/boheme4.gif",
+          "thumbnail_url": "https://www.reginaopera.org/images/boheme4.gif",
+          "mime_type": "image/gif",
+          "dimensions": {
+            "width": 536,
+            "height": 355
+          },
+          "tags": [
+            "gif",
+            "opera-boheme"
+          ],
+          "captured_at": null,
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_af423766",
+          "type": "image",
+          "title": "boheme5",
+          "url": "https://www.reginaopera.org/images/boheme5.gif",
+          "thumbnail_url": "https://www.reginaopera.org/images/boheme5.gif",
+          "mime_type": "image/gif",
+          "dimensions": {
+            "width": 217,
+            "height": 236
+          },
+          "tags": [
+            "gif",
+            "opera-boheme"
+          ],
+          "captured_at": null,
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_31b6175c",
+          "type": "image",
+          "title": "boheme5sm",
+          "url": "https://www.reginaopera.org/images/boheme5sm.gif",
+          "thumbnail_url": "https://www.reginaopera.org/images/boheme5sm.gif",
+          "mime_type": "image/gif",
+          "dimensions": {
+            "width": 151,
+            "height": 165
+          },
+          "tags": [
+            "gif",
+            "opera-boheme"
+          ],
+          "captured_at": null,
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_900663ad",
+          "type": "image",
+          "title": "boheme 2012 01",
+          "url": "https://www.reginaopera.org/images/boheme_2012_01.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/boheme_2012_01.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 800,
+            "height": 531
+          },
+          "tags": [
+            "jpeg",
+            "opera-boheme"
+          ],
+          "captured_at": "2012-01-01T00:00:00+00:00",
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_dd8f26f5",
+          "type": "image",
+          "title": "boheme 2012 01",
+          "url": "https://www.reginaopera.org/images/boheme_2012_01_sm.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/boheme_2012_01_sm.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 200,
+            "height": 133
+          },
+          "tags": [
+            "jpeg",
+            "opera-boheme"
+          ],
+          "captured_at": "2012-01-01T00:00:00+00:00",
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_95db2afa",
+          "type": "image",
+          "title": "boheme 2012 02",
+          "url": "https://www.reginaopera.org/images/boheme_2012_02.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/boheme_2012_02.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 800,
+            "height": 531
+          },
+          "tags": [
+            "jpeg",
+            "opera-boheme"
+          ],
+          "captured_at": "2012-01-01T00:00:00+00:00",
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_4647cd54",
+          "type": "image",
+          "title": "boheme 2012 02",
+          "url": "https://www.reginaopera.org/images/boheme_2012_02_sm.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/boheme_2012_02_sm.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 200,
+            "height": 133
+          },
+          "tags": [
+            "jpeg",
+            "opera-boheme"
+          ],
+          "captured_at": "2012-01-01T00:00:00+00:00",
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_d5137cfb",
+          "type": "image",
+          "title": "boheme 2012 03",
+          "url": "https://www.reginaopera.org/images/boheme_2012_03.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/boheme_2012_03.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 531,
+            "height": 800
+          },
+          "tags": [
+            "jpeg",
+            "opera-boheme"
+          ],
+          "captured_at": "2012-01-01T00:00:00+00:00",
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_8b6f81ff",
+          "type": "image",
+          "title": "boheme 2012 03",
+          "url": "https://www.reginaopera.org/images/boheme_2012_03_sm.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/boheme_2012_03_sm.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 133,
+            "height": 200
+          },
+          "tags": [
+            "jpeg",
+            "opera-boheme"
+          ],
+          "captured_at": "2012-01-01T00:00:00+00:00",
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_10a2a03f",
+          "type": "image",
+          "title": "boheme 2012 04",
+          "url": "https://www.reginaopera.org/images/boheme_2012_04.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/boheme_2012_04.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 800,
+            "height": 531
+          },
+          "tags": [
+            "jpeg",
+            "opera-boheme"
+          ],
+          "captured_at": "2012-01-01T00:00:00+00:00",
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_cccce14a",
+          "type": "image",
+          "title": "boheme 2012 04",
+          "url": "https://www.reginaopera.org/images/boheme_2012_04_sm.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/boheme_2012_04_sm.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 200,
+            "height": 133
+          },
+          "tags": [
+            "jpeg",
+            "opera-boheme"
+          ],
+          "captured_at": "2012-01-01T00:00:00+00:00",
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_7a45f74f",
+          "type": "image",
+          "title": "bohpho1",
+          "url": "https://www.reginaopera.org/images/bohpho1.gif",
+          "thumbnail_url": "https://www.reginaopera.org/images/bohpho1.gif",
+          "mime_type": "image/gif",
+          "dimensions": {
+            "width": 437,
+            "height": 293
+          },
+          "tags": [
+            "gif"
+          ],
+          "captured_at": null,
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_8dc3d7f6",
+          "type": "image",
+          "title": "bohpho2",
+          "url": "https://www.reginaopera.org/images/bohpho2.gif",
+          "thumbnail_url": "https://www.reginaopera.org/images/bohpho2.gif",
+          "mime_type": "image/gif",
+          "dimensions": {
+            "width": 437,
+            "height": 293
+          },
+          "tags": [
+            "gif"
+          ],
+          "captured_at": null,
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_e02cf0bb",
+          "type": "image",
+          "title": "brooklynchamberlogo",
+          "url": "https://www.reginaopera.org/images/brooklynchamberlogo.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/brooklynchamberlogo.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 86,
+            "height": 30
+          },
+          "tags": [
+            "logo",
+            "icon",
+            "jpeg"
+          ],
+          "captured_at": null,
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_835e8de5",
+          "type": "image",
+          "title": "butterfly 2011 01",
+          "url": "https://www.reginaopera.org/images/butterfly_2011_01.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/butterfly_2011_01.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 800,
+            "height": 531
+          },
+          "tags": [
+            "jpeg",
+            "opera-butterfly"
+          ],
+          "captured_at": "2011-01-01T00:00:00+00:00",
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_2f9e8bd9",
+          "type": "image",
+          "title": "butterfly 2011 01",
+          "url": "https://www.reginaopera.org/images/butterfly_2011_01_small.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/butterfly_2011_01_small.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 200,
+            "height": 133
+          },
+          "tags": [
+            "jpeg",
+            "opera-butterfly"
+          ],
+          "captured_at": "2011-01-01T00:00:00+00:00",
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_2e2b87ac",
+          "type": "image",
+          "title": "butterfly 2011 02",
+          "url": "https://www.reginaopera.org/images/butterfly_2011_02.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/butterfly_2011_02.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 800,
+            "height": 531
+          },
+          "tags": [
+            "jpeg",
+            "opera-butterfly"
+          ],
+          "captured_at": "2011-01-01T00:00:00+00:00",
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_21aaed92",
+          "type": "image",
+          "title": "butterfly 2011 02",
+          "url": "https://www.reginaopera.org/images/butterfly_2011_02_small.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/butterfly_2011_02_small.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 200,
+            "height": 133
+          },
+          "tags": [
+            "jpeg",
+            "opera-butterfly"
+          ],
+          "captured_at": "2011-01-01T00:00:00+00:00",
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_3698b59c",
+          "type": "image",
+          "title": "butterfly 2011 03",
+          "url": "https://www.reginaopera.org/images/butterfly_2011_03.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/butterfly_2011_03.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 800,
+            "height": 531
+          },
+          "tags": [
+            "jpeg",
+            "opera-butterfly"
+          ],
+          "captured_at": "2011-01-01T00:00:00+00:00",
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_de04877f",
+          "type": "image",
+          "title": "butterfly 2011 03",
+          "url": "https://www.reginaopera.org/images/butterfly_2011_03_small.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/butterfly_2011_03_small.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 200,
+            "height": 132
+          },
+          "tags": [
+            "jpeg",
+            "opera-butterfly"
+          ],
+          "captured_at": "2011-01-01T00:00:00+00:00",
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_db728dc1",
+          "type": "image",
+          "title": "butterfly 2011 04",
+          "url": "https://www.reginaopera.org/images/butterfly_2011_04.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/butterfly_2011_04.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 797,
+            "height": 459
+          },
+          "tags": [
+            "jpeg",
+            "opera-butterfly"
+          ],
+          "captured_at": "2011-01-01T00:00:00+00:00",
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_26827321",
+          "type": "image",
+          "title": "butterfly 2011 04",
+          "url": "https://www.reginaopera.org/images/butterfly_2011_04_small.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/butterfly_2011_04_small.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 200,
+            "height": 132
+          },
+          "tags": [
+            "jpeg",
+            "opera-butterfly"
+          ],
+          "captured_at": "2011-01-01T00:00:00+00:00",
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_6e98b1dd",
+          "type": "image",
+          "title": "butterfly 2011 letter",
+          "url": "https://www.reginaopera.org/images/butterfly_2011_letter.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/butterfly_2011_letter.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 600,
+            "height": 447
+          },
+          "tags": [
+            "jpeg",
+            "opera-butterfly"
+          ],
+          "captured_at": "2011-01-01T00:00:00+00:00",
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_a64e4193",
+          "type": "image",
+          "title": "buy tickets",
+          "url": "https://www.reginaopera.org/images/buy-tickets_sm.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/buy-tickets_sm.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 54,
+            "height": 30
+          },
+          "tags": [
+            "icon",
+            "jpeg"
+          ],
+          "captured_at": null,
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_33dfa01e",
+          "type": "image",
+          "title": "carmen galli marie",
+          "url": "https://www.reginaopera.org/images/carmen_galli-marie.gif",
+          "thumbnail_url": "https://www.reginaopera.org/images/carmen_galli-marie.gif",
+          "mime_type": "image/gif",
+          "dimensions": {
+            "width": 145,
+            "height": 354
+          },
+          "tags": [
+            "gif",
+            "opera-carmen"
+          ],
+          "captured_at": null,
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_2fe4054c",
+          "type": "image",
+          "title": "caruso manrico",
+          "url": "https://www.reginaopera.org/images/caruso_manrico.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/caruso_manrico.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 308,
+            "height": 500
+          },
+          "tags": [
+            "jpeg"
+          ],
+          "captured_at": null,
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_32009345",
+          "type": "image",
+          "title": "carusocanio",
+          "url": "https://www.reginaopera.org/images/carusocanio.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/carusocanio.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 177,
+            "height": 304
+          },
+          "tags": [
+            "jpeg"
+          ],
+          "captured_at": null,
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_8b2370e9",
+          "type": "image",
+          "title": "carusoduke",
+          "url": "https://www.reginaopera.org/images/carusoduke.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/carusoduke.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 155,
+            "height": 239
+          },
+          "tags": [
+            "jpeg"
+          ],
+          "captured_at": null,
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_f2fa0dd3",
+          "type": "image",
+          "title": "cav",
+          "url": "https://www.reginaopera.org/images/cav.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/cav.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 225,
+            "height": 167
+          },
+          "tags": [
+            "jpeg"
+          ],
+          "captured_at": null,
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_2426c4b6",
+          "type": "image",
+          "title": "cav2",
+          "url": "https://www.reginaopera.org/images/cav2.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/cav2.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 200,
+            "height": 289
+          },
+          "tags": [
+            "jpeg"
+          ],
+          "captured_at": null,
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_fdf59497",
+          "type": "image",
+          "title": "concert3 8 09",
+          "url": "https://www.reginaopera.org/images/concert3-8-09.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/concert3-8-09.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 461,
+            "height": 500
+          },
+          "tags": [
+            "jpeg",
+            "concert"
+          ],
+          "captured_at": null,
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_9d5aaded",
+          "type": "image",
+          "title": "deluca schicchi",
+          "url": "https://www.reginaopera.org/images/deluca_schicchi.gif",
+          "thumbnail_url": "https://www.reginaopera.org/images/deluca_schicchi.gif",
+          "mime_type": "image/gif",
+          "dimensions": {
+            "width": 224,
+            "height": 292
+          },
+          "tags": [
+            "gif"
+          ],
+          "captured_at": null,
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_f85b3441",
+          "type": "image",
+          "title": "donizetti",
+          "url": "https://www.reginaopera.org/images/donizetti.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/donizetti.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 300,
+            "height": 407
+          },
+          "tags": [
+            "jpeg"
+          ],
+          "captured_at": null,
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_9040bcc",
+          "type": "image",
+          "title": "elixirlibrettocover",
+          "url": "https://www.reginaopera.org/images/elixirlibrettocover_cropped_resized.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/elixirlibrettocover_cropped_resized.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 264,
+            "height": 400
+          },
+          "tags": [
+            "jpeg",
+            "opera-elixir",
+            "cover"
+          ],
+          "captured_at": null,
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_f9bc9941",
+          "type": "image",
+          "title": "f logo",
+          "url": "https://www.reginaopera.org/images/f_logo.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/f_logo.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 70,
+            "height": 70
+          },
+          "tags": [
+            "logo",
+            "icon",
+            "jpeg"
+          ],
+          "captured_at": null,
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_f5d7030a",
+          "type": "image",
+          "title": "f logo RGB Blue 58",
+          "url": "https://www.reginaopera.org/images/f_logo_RGB-Blue_58_resized.png",
+          "thumbnail_url": "https://www.reginaopera.org/images/f_logo_RGB-Blue_58_resized.png",
+          "mime_type": "image/png",
+          "dimensions": {
+            "width": 30,
+            "height": 30
+          },
+          "tags": [
+            "logo",
+            "icon",
+            "png"
+          ],
+          "captured_at": null,
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_c17f141f",
+          "type": "image",
+          "title": "f logo RGB Blue 582",
+          "url": "https://www.reginaopera.org/images/f_logo_RGB-Blue_58_resized2.png",
+          "thumbnail_url": "https://www.reginaopera.org/images/f_logo_RGB-Blue_58_resized2.png",
+          "mime_type": "image/png",
+          "dimensions": {
+            "width": 60,
+            "height": 60
+          },
+          "tags": [
+            "logo",
+            "icon",
+            "png"
+          ],
+          "captured_at": null,
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_101f6178",
+          "type": "image",
+          "title": "facebook logo sm",
+          "url": "https://www.reginaopera.org/images/facebook-logo-sm.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/facebook-logo-sm.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 30,
+            "height": 30
+          },
+          "tags": [
+            "logo",
+            "icon",
+            "jpeg"
+          ],
+          "captured_at": null,
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_bd6646c9",
+          "type": "image",
+          "title": "farrar tosca",
+          "url": "https://www.reginaopera.org/images/farrar_tosca.png",
+          "thumbnail_url": "https://www.reginaopera.org/images/farrar_tosca.png",
+          "mime_type": "image/png",
+          "dimensions": {
+            "width": 367,
+            "height": 500
+          },
+          "tags": [
+            "png",
+            "opera-tosca"
+          ],
+          "captured_at": null,
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_cce7777b",
+          "type": "image",
+          "title": "galli curci violetta",
+          "url": "https://www.reginaopera.org/images/galli-curci_violetta.png",
+          "thumbnail_url": "https://www.reginaopera.org/images/galli-curci_violetta.png",
+          "mime_type": "image/png",
+          "dimensions": {
+            "width": 185,
+            "height": 250
+          },
+          "tags": [
+            "png"
+          ],
+          "captured_at": null,
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_70fd8bea",
+          "type": "image",
+          "title": "galli curci violetta",
+          "url": "https://www.reginaopera.org/images/galli-curci_violetta_sm.png",
+          "thumbnail_url": "https://www.reginaopera.org/images/galli-curci_violetta_sm.png",
+          "mime_type": "image/png",
+          "dimensions": {
+            "width": 185,
+            "height": 250
+          },
+          "tags": [
+            "png"
+          ],
+          "captured_at": null,
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_992cfb96",
+          "type": "image",
+          "title": "geisha",
+          "url": "https://www.reginaopera.org/images/geisha.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/geisha.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 158,
+            "height": 394
+          },
+          "tags": [
+            "opera-geisha",
+            "jpeg"
+          ],
+          "captured_at": null,
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_fd57e9f",
+          "type": "image",
+          "title": "gilbert",
+          "url": "https://www.reginaopera.org/images/gilbert.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/gilbert.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 224,
+            "height": 180
+          },
+          "tags": [
+            "jpeg"
+          ],
+          "captured_at": null,
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_792d08c1",
+          "type": "image",
+          "title": "give",
+          "url": "https://www.reginaopera.org/images/give_sm.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/give_sm.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 50,
+            "height": 50
+          },
+          "tags": [
+            "icon",
+            "jpeg"
+          ],
+          "captured_at": null,
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_814ee91e",
+          "type": "image",
+          "title": "gotta 2",
+          "url": "https://www.reginaopera.org/images/gotta_2.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/gotta_2.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 657,
+            "height": 734
+          },
+          "tags": [
+            "jpeg"
+          ],
+          "captured_at": null,
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_bc84b65c",
+          "type": "image",
+          "title": "hanselbw",
+          "url": "https://www.reginaopera.org/images/hanselbw.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/hanselbw.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 305,
+            "height": 440
+          },
+          "tags": [
+            "jpeg"
+          ],
+          "captured_at": null,
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_ff0001e6",
+          "type": "image",
+          "title": "hoffman reh",
+          "url": "https://www.reginaopera.org/images/hoffman-reh.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/hoffman-reh.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 521,
+            "height": 600
+          },
+          "tags": [
+            "jpeg"
+          ],
+          "captured_at": null,
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_f5bbff4",
+          "type": "image",
+          "title": "hoffman contact",
+          "url": "https://www.reginaopera.org/images/hoffman_contact.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/hoffman_contact.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 467,
+            "height": 500
+          },
+          "tags": [
+            "jpeg"
+          ],
+          "captured_at": null,
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_79ae537b",
+          "type": "image",
+          "title": "hoffmann 2011 01",
+          "url": "https://www.reginaopera.org/images/hoffmann_2011_01.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/hoffmann_2011_01.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 800,
+            "height": 531
+          },
+          "tags": [
+            "opera-hoffmann",
+            "jpeg"
+          ],
+          "captured_at": "2011-01-01T00:00:00+00:00",
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_2488e98a",
+          "type": "image",
+          "title": "hoffmann 2011 01",
+          "url": "https://www.reginaopera.org/images/hoffmann_2011_01_small.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/hoffmann_2011_01_small.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 200,
+            "height": 133
+          },
+          "tags": [
+            "opera-hoffmann",
+            "jpeg"
+          ],
+          "captured_at": "2011-01-01T00:00:00+00:00",
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_5a40bc8e",
+          "type": "image",
+          "title": "hoffmann 2011 02",
+          "url": "https://www.reginaopera.org/images/hoffmann_2011_02.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/hoffmann_2011_02.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 800,
+            "height": 531
+          },
+          "tags": [
+            "opera-hoffmann",
+            "jpeg"
+          ],
+          "captured_at": "2011-01-01T00:00:00+00:00",
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_60f361cf",
+          "type": "image",
+          "title": "hoffmann 2011 02",
+          "url": "https://www.reginaopera.org/images/hoffmann_2011_02_small.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/hoffmann_2011_02_small.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 200,
+            "height": 133
+          },
+          "tags": [
+            "opera-hoffmann",
+            "jpeg"
+          ],
+          "captured_at": "2011-01-01T00:00:00+00:00",
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_ab32a4ba",
+          "type": "image",
+          "title": "hoffmann 2011 03",
+          "url": "https://www.reginaopera.org/images/hoffmann_2011_03.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/hoffmann_2011_03.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 800,
+            "height": 531
+          },
+          "tags": [
+            "opera-hoffmann",
+            "jpeg"
+          ],
+          "captured_at": "2011-01-01T00:00:00+00:00",
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_dc02b75e",
+          "type": "image",
+          "title": "hoffmann 2011 03",
+          "url": "https://www.reginaopera.org/images/hoffmann_2011_03_small.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/hoffmann_2011_03_small.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 200,
+            "height": 133
+          },
+          "tags": [
+            "opera-hoffmann",
+            "jpeg"
+          ],
+          "captured_at": "2011-01-01T00:00:00+00:00",
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_816b6218",
+          "type": "image",
+          "title": "hoffmann 2011 04",
+          "url": "https://www.reginaopera.org/images/hoffmann_2011_04.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/hoffmann_2011_04.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 800,
+            "height": 531
+          },
+          "tags": [
+            "opera-hoffmann",
+            "jpeg"
+          ],
+          "captured_at": "2011-01-01T00:00:00+00:00",
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_8fe8ca48",
+          "type": "image",
+          "title": "hoffmann 2011 04",
+          "url": "https://www.reginaopera.org/images/hoffmann_2011_04_small.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/hoffmann_2011_04_small.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 200,
+            "height": 133
+          },
+          "tags": [
+            "opera-hoffmann",
+            "jpeg"
+          ],
+          "captured_at": "2011-01-01T00:00:00+00:00",
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_61f2305c",
+          "type": "image",
+          "title": "hoffmann story",
+          "url": "https://www.reginaopera.org/images/hoffmann_story.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/hoffmann_story.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 466,
+            "height": 500
+          },
+          "tags": [
+            "opera-hoffmann",
+            "jpeg"
+          ],
+          "captured_at": null,
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_4f79001",
+          "type": "image",
+          "title": "isaac talazac hoffmann1881",
+          "url": "https://www.reginaopera.org/images/isaac_talazac_hoffmann1881.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/isaac_talazac_hoffmann1881.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 450,
+            "height": 484
+          },
+          "tags": [
+            "opera-hoffmann",
+            "jpeg"
+          ],
+          "captured_at": "1881-01-01T00:00:00+00:00",
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_ba190256",
+          "type": "image",
+          "title": "lablache",
+          "url": "https://www.reginaopera.org/images/lablache.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/lablache.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 300,
+            "height": 390
+          },
+          "tags": [
+            "jpeg"
+          ],
+          "captured_at": null,
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_f9352da7",
+          "type": "image",
+          "title": "lehar",
+          "url": "https://www.reginaopera.org/images/lehar.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/lehar.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 300,
+            "height": 425
+          },
+          "tags": [
+            "jpeg"
+          ],
+          "captured_at": null,
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_536ca998",
+          "type": "image",
+          "title": "leoncavallo",
+          "url": "https://www.reginaopera.org/images/leoncavallo_sm.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/leoncavallo_sm.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 300,
+            "height": 447
+          },
+          "tags": [
+            "jpeg"
+          ],
+          "captured_at": null,
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_238e31a",
+          "type": "image",
+          "title": "logos",
+          "url": "https://www.reginaopera.org/images/logos.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/logos.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 500,
+            "height": 84
+          },
+          "tags": [
+            "logo",
+            "jpeg"
+          ],
+          "captured_at": null,
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_5323d66f",
+          "type": "image",
+          "title": "luciaoldscore",
+          "url": "https://www.reginaopera.org/images/luciaoldscore_resized.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/luciaoldscore_resized.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 295,
+            "height": 400
+          },
+          "tags": [
+            "jpeg",
+            "score",
+            "opera-lucia"
+          ],
+          "captured_at": null,
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_19b0b54f",
+          "type": "image",
+          "title": "manonbwgraphic",
+          "url": "https://www.reginaopera.org/images/manonbwgraphic.png",
+          "thumbnail_url": "https://www.reginaopera.org/images/manonbwgraphic.png",
+          "mime_type": "image/png",
+          "dimensions": {
+            "width": 350,
+            "height": 427
+          },
+          "tags": [
+            "png",
+            "opera-manon"
+          ],
+          "captured_at": null,
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_5b464669",
+          "type": "image",
+          "title": "manonlescautoldscore",
+          "url": "https://www.reginaopera.org/images/manonlescautoldscore_resized.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/manonlescautoldscore_resized.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 268,
+            "height": 400
+          },
+          "tags": [
+            "jpeg",
+            "score",
+            "opera-manon"
+          ],
+          "captured_at": null,
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_f8c10500",
+          "type": "image",
+          "title": "mbphot1",
+          "url": "https://www.reginaopera.org/images/mbphot1.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/mbphot1.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 373,
+            "height": 250
+          },
+          "tags": [
+            "jpeg"
+          ],
+          "captured_at": null,
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_4cd631e5",
+          "type": "image",
+          "title": "mbphot2",
+          "url": "https://www.reginaopera.org/images/mbphot2.JPG",
+          "thumbnail_url": "https://www.reginaopera.org/images/mbphot2.JPG",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 373,
+            "height": 250
+          },
+          "tags": [
+            "jpeg"
+          ],
+          "captured_at": null,
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_b90a1570",
+          "type": "image",
+          "title": "mbphot3",
+          "url": "https://www.reginaopera.org/images/mbphot3.JPG",
+          "thumbnail_url": "https://www.reginaopera.org/images/mbphot3.JPG",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 875,
+            "height": 586
+          },
+          "tags": [
+            "jpeg"
+          ],
+          "captured_at": null,
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_4cac5dfd",
+          "type": "image",
+          "title": "mbphot4",
+          "url": "https://www.reginaopera.org/images/mbphot4.JPG",
+          "thumbnail_url": "https://www.reginaopera.org/images/mbphot4.JPG",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 373,
+            "height": 250
+          },
+          "tags": [
+            "jpeg"
+          ],
+          "captured_at": null,
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_be9f4ee1",
+          "type": "image",
+          "title": "mephistopheles",
+          "url": "https://www.reginaopera.org/images/mephistopheles.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/mephistopheles.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 440,
+            "height": 520
+          },
+          "tags": [
+            "jpeg"
+          ],
+          "captured_at": null,
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_c38f8acf",
+          "type": "image",
+          "title": "merrywidowoldscore",
+          "url": "https://www.reginaopera.org/images/merrywidowoldscore_resized.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/merrywidowoldscore_resized.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 307,
+            "height": 400
+          },
+          "tags": [
+            "jpeg",
+            "opera-merrywidow",
+            "score"
+          ],
+          "captured_at": null,
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_2f880970",
+          "type": "image",
+          "title": "mik tree",
+          "url": "https://www.reginaopera.org/images/mik_tree.gif",
+          "thumbnail_url": "https://www.reginaopera.org/images/mik_tree.gif",
+          "mime_type": "image/gif",
+          "dimensions": {
+            "width": 300,
+            "height": 415
+          },
+          "tags": [
+            "gif"
+          ],
+          "captured_at": null,
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_e9c8c366",
+          "type": "image",
+          "title": "mikado entry",
+          "url": "https://www.reginaopera.org/images/mikado_entry.gif",
+          "thumbnail_url": "https://www.reginaopera.org/images/mikado_entry.gif",
+          "mime_type": "image/gif",
+          "dimensions": {
+            "width": 423,
+            "height": 305
+          },
+          "tags": [
+            "opera-mikado",
+            "gif"
+          ],
+          "captured_at": null,
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_2e02a950",
+          "type": "image",
+          "title": "mozart",
+          "url": "https://www.reginaopera.org/images/mozart.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/mozart.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 320,
+            "height": 420
+          },
+          "tags": [
+            "jpeg"
+          ],
+          "captured_at": null,
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_8dbea9d3",
+          "type": "image",
+          "title": "mozart",
+          "url": "https://www.reginaopera.org/images/mozart_sm.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/mozart_sm.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 300,
+            "height": 393
+          },
+          "tags": [
+            "jpeg"
+          ],
+          "captured_at": null,
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_c608c25a",
+          "type": "image",
+          "title": "olph bus map",
+          "url": "https://www.reginaopera.org/images/olph_bus_map.png",
+          "thumbnail_url": "https://www.reginaopera.org/images/olph_bus_map.png",
+          "mime_type": "image/png",
+          "dimensions": {
+            "width": 700,
+            "height": 393
+          },
+          "tags": [
+            "map",
+            "png"
+          ],
+          "captured_at": null,
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_e4c2a98d",
+          "type": "image",
+          "title": "olph 1",
+          "url": "https://www.reginaopera.org/images/olph_sm_1.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/olph_sm_1.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 700,
+            "height": 467
+          },
+          "tags": [
+            "jpeg"
+          ],
+          "captured_at": null,
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_9cb3b616",
+          "type": "image",
+          "title": "olph",
+          "url": "https://www.reginaopera.org/images/olph_sm_600px.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/olph_sm_600px.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 600,
+            "height": 400
+          },
+          "tags": [
+            "jpeg"
+          ],
+          "captured_at": null,
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_99af3ee5",
+          "type": "image",
+          "title": "pagliacci 2014 rohm",
+          "url": "https://www.reginaopera.org/images/pagliacci_2014_rohm.png",
+          "thumbnail_url": "https://www.reginaopera.org/images/pagliacci_2014_rohm.png",
+          "mime_type": "image/png",
+          "dimensions": {
+            "width": 350,
+            "height": 557
+          },
+          "tags": [
+            "opera-pagliacci",
+            "png"
+          ],
+          "captured_at": "2014-01-01T00:00:00+00:00",
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_14d3694c",
+          "type": "image",
+          "title": "photostrip",
+          "url": "https://www.reginaopera.org/images/photostrip.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/photostrip.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 800,
+            "height": 176
+          },
+          "tags": [
+            "jpeg",
+            "photo-strip",
+            "photograph"
+          ],
+          "captured_at": null,
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_81774f76",
+          "type": "image",
+          "title": "puccini",
+          "url": "https://www.reginaopera.org/images/puccini.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/puccini.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 300,
+            "height": 427
+          },
+          "tags": [
+            "jpeg"
+          ],
+          "captured_at": null,
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_8ed19b91",
+          "type": "image",
+          "title": "reginaOperaCompany digital website.black",
+          "url": "https://www.reginaopera.org/images/reginaOperaCompany_digital_website.black.png",
+          "thumbnail_url": "https://www.reginaopera.org/images/reginaOperaCompany_digital_website.black.png",
+          "mime_type": "image/png",
+          "dimensions": {
+            "width": 150,
+            "height": 150
+          },
+          "tags": [
+            "png"
+          ],
+          "captured_at": null,
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_e1c82d32",
+          "type": "image",
+          "title": "rfconcert10 18 2015",
+          "url": "https://www.reginaopera.org/images/rfconcert10-18-2015.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/rfconcert10-18-2015.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 533,
+            "height": 800
+          },
+          "tags": [
+            "jpeg",
+            "concert"
+          ],
+          "captured_at": "2015-01-01T00:00:00+00:00",
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_1964c720",
+          "type": "image",
+          "title": "rossini",
+          "url": "https://www.reginaopera.org/images/rossini.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/rossini.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 311,
+            "height": 392
+          },
+          "tags": [
+            "jpeg"
+          ],
+          "captured_at": null,
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_e41831a",
+          "type": "image",
+          "title": "sammarco figaro",
+          "url": "https://www.reginaopera.org/images/sammarco_figaro.png",
+          "thumbnail_url": "https://www.reginaopera.org/images/sammarco_figaro.png",
+          "mime_type": "image/png",
+          "dimensions": {
+            "width": 262,
+            "height": 400
+          },
+          "tags": [
+            "png",
+            "opera-figaro"
+          ],
+          "captured_at": null,
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_9ee00b00",
+          "type": "image",
+          "title": "schicchi pisano",
+          "url": "https://www.reginaopera.org/images/schicchi-pisano.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/schicchi-pisano.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 500,
+            "height": 333
+          },
+          "tags": [
+            "jpeg"
+          ],
+          "captured_at": null,
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_bed63893",
+          "type": "image",
+          "title": "schicchi weeping",
+          "url": "https://www.reginaopera.org/images/schicchi_weeping.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/schicchi_weeping.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 800,
+            "height": 533
+          },
+          "tags": [
+            "jpeg"
+          ],
+          "captured_at": null,
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_b99df536",
+          "type": "image",
+          "title": "scotti don giovanni",
+          "url": "https://www.reginaopera.org/images/scotti-don-giovanni.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/scotti-don-giovanni.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 277,
+            "height": 408
+          },
+          "tags": [
+            "jpeg",
+            "opera-giovanni"
+          ],
+          "captured_at": null,
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_5d87682c",
+          "type": "image",
+          "title": "serva01 hylton ryan petrova",
+          "url": "https://www.reginaopera.org/images/serva01_hylton_ryan_petrova.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/serva01_hylton_ryan_petrova.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 190,
+            "height": 300
+          },
+          "tags": [
+            "jpeg",
+            "opera-serva"
+          ],
+          "captured_at": null,
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_dccaa45d",
+          "type": "image",
+          "title": "serva 2013 01",
+          "url": "https://www.reginaopera.org/images/serva_2013_01.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/serva_2013_01.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 800,
+            "height": 531
+          },
+          "tags": [
+            "jpeg",
+            "opera-serva"
+          ],
+          "captured_at": "2013-01-01T00:00:00+00:00",
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_d61897b9",
+          "type": "image",
+          "title": "serva 2013 01",
+          "url": "https://www.reginaopera.org/images/serva_2013_01_sm.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/serva_2013_01_sm.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 200,
+            "height": 133
+          },
+          "tags": [
+            "jpeg",
+            "opera-serva"
+          ],
+          "captured_at": "2013-01-01T00:00:00+00:00",
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_48c8ce9b",
+          "type": "image",
+          "title": "serva 2013 02",
+          "url": "https://www.reginaopera.org/images/serva_2013_02.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/serva_2013_02.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 800,
+            "height": 531
+          },
+          "tags": [
+            "jpeg",
+            "opera-serva"
+          ],
+          "captured_at": "2013-01-01T00:00:00+00:00",
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_c069b68a",
+          "type": "image",
+          "title": "serva 2013 02",
+          "url": "https://www.reginaopera.org/images/serva_2013_02_sm.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/serva_2013_02_sm.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 200,
+            "height": 133
+          },
+          "tags": [
+            "jpeg",
+            "opera-serva"
+          ],
+          "captured_at": "2013-01-01T00:00:00+00:00",
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_c7e204c7",
+          "type": "image",
+          "title": "serva 2013 03",
+          "url": "https://www.reginaopera.org/images/serva_2013_03.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/serva_2013_03.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 399,
+            "height": 600
+          },
+          "tags": [
+            "jpeg",
+            "opera-serva"
+          ],
+          "captured_at": "2013-01-01T00:00:00+00:00",
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_fcf4f81f",
+          "type": "image",
+          "title": "serva 2013 03",
+          "url": "https://www.reginaopera.org/images/serva_2013_03_sm.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/serva_2013_03_sm.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 127,
+            "height": 200
+          },
+          "tags": [
+            "jpeg",
+            "opera-serva"
+          ],
+          "captured_at": "2013-01-01T00:00:00+00:00",
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_1fcd1bc8",
+          "type": "image",
+          "title": "serva 2013 04",
+          "url": "https://www.reginaopera.org/images/serva_2013_04.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/serva_2013_04.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 800,
+            "height": 531
+          },
+          "tags": [
+            "jpeg",
+            "opera-serva"
+          ],
+          "captured_at": "2013-01-01T00:00:00+00:00",
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_f45df315",
+          "type": "image",
+          "title": "serva 2013 04",
+          "url": "https://www.reginaopera.org/images/serva_2013_04_sm.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/serva_2013_04_sm.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 200,
+            "height": 132
+          },
+          "tags": [
+            "jpeg",
+            "opera-serva"
+          ],
+          "captured_at": "2013-01-01T00:00:00+00:00",
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_e59fc333",
+          "type": "image",
+          "title": "strauss",
+          "url": "https://www.reginaopera.org/images/strauss.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/strauss.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 307,
+            "height": 472
+          },
+          "tags": [
+            "jpeg"
+          ],
+          "captured_at": null,
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_77b151cc",
+          "type": "image",
+          "title": "sullivan",
+          "url": "https://www.reginaopera.org/images/sullivan.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/sullivan.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 169,
+            "height": 224
+          },
+          "tags": [
+            "jpeg"
+          ],
+          "captured_at": null,
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_682726ae",
+          "type": "image",
+          "title": "sunsetparktree",
+          "url": "https://www.reginaopera.org/images/sunsetparktree.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/sunsetparktree.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 426,
+            "height": 640
+          },
+          "tags": [
+            "jpeg"
+          ],
+          "captured_at": null,
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_a141dac2",
+          "type": "image",
+          "title": "suor01 heyn petrova",
+          "url": "https://www.reginaopera.org/images/suor01_heyn_petrova.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/suor01_heyn_petrova.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 209,
+            "height": 300
+          },
+          "tags": [
+            "jpeg",
+            "opera-suor"
+          ],
+          "captured_at": null,
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_150d6af0",
+          "type": "image",
+          "title": "suor 2013 01",
+          "url": "https://www.reginaopera.org/images/suor_2013_01.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/suor_2013_01.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 800,
+            "height": 531
+          },
+          "tags": [
+            "jpeg",
+            "opera-suor"
+          ],
+          "captured_at": "2013-01-01T00:00:00+00:00",
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_2c8c5aa2",
+          "type": "image",
+          "title": "suor 2013 01",
+          "url": "https://www.reginaopera.org/images/suor_2013_01_sm.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/suor_2013_01_sm.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 200,
+            "height": 133
+          },
+          "tags": [
+            "jpeg",
+            "opera-suor"
+          ],
+          "captured_at": "2013-01-01T00:00:00+00:00",
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_54c9abd3",
+          "type": "image",
+          "title": "suor 2013 02",
+          "url": "https://www.reginaopera.org/images/suor_2013_02.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/suor_2013_02.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 800,
+            "height": 531
+          },
+          "tags": [
+            "jpeg",
+            "opera-suor"
+          ],
+          "captured_at": "2013-01-01T00:00:00+00:00",
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_c55957d6",
+          "type": "image",
+          "title": "suor 2013 02",
+          "url": "https://www.reginaopera.org/images/suor_2013_02_sm.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/suor_2013_02_sm.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 200,
+            "height": 133
+          },
+          "tags": [
+            "jpeg",
+            "opera-suor"
+          ],
+          "captured_at": "2013-01-01T00:00:00+00:00",
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_cb3d3fb5",
+          "type": "image",
+          "title": "suor 2013 03",
+          "url": "https://www.reginaopera.org/images/suor_2013_03.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/suor_2013_03.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 533,
+            "height": 800
+          },
+          "tags": [
+            "jpeg",
+            "opera-suor"
+          ],
+          "captured_at": "2013-01-01T00:00:00+00:00",
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_6162716",
+          "type": "image",
+          "title": "suor 2013 03",
+          "url": "https://www.reginaopera.org/images/suor_2013_03_sm.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/suor_2013_03_sm.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 133,
+            "height": 200
+          },
+          "tags": [
+            "jpeg",
+            "opera-suor"
+          ],
+          "captured_at": "2013-01-01T00:00:00+00:00",
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_e8d805b7",
+          "type": "image",
+          "title": "suor 2013 04",
+          "url": "https://www.reginaopera.org/images/suor_2013_04.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/suor_2013_04.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 800,
+            "height": 542
+          },
+          "tags": [
+            "jpeg",
+            "opera-suor"
+          ],
+          "captured_at": "2013-01-01T00:00:00+00:00",
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_c9a947af",
+          "type": "image",
+          "title": "suor 2013 04",
+          "url": "https://www.reginaopera.org/images/suor_2013_04_sm.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/suor_2013_04_sm.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 200,
+            "height": 136
+          },
+          "tags": [
+            "jpeg",
+            "opera-suor"
+          ],
+          "captured_at": "2013-01-01T00:00:00+00:00",
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_f87535d6",
+          "type": "image",
+          "title": "suor premiere",
+          "url": "https://www.reginaopera.org/images/suor_premiere_sm.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/suor_premiere_sm.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 319,
+            "height": 243
+          },
+          "tags": [
+            "jpeg",
+            "opera-suor"
+          ],
+          "captured_at": null,
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_c283b72d",
+          "type": "image",
+          "title": "supertitle",
+          "url": "https://www.reginaopera.org/images/supertitle.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/supertitle.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 553,
+            "height": 68
+          },
+          "tags": [
+            "jpeg"
+          ],
+          "captured_at": null,
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_402593cd",
+          "type": "image",
+          "title": "tabarro poster cropped",
+          "url": "https://www.reginaopera.org/images/tabarro%20poster%20cropped.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/tabarro%20poster%20cropped.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 311,
+            "height": 452
+          },
+          "tags": [
+            "jpeg"
+          ],
+          "captured_at": null,
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_29fbcf77",
+          "type": "image",
+          "title": "tamagno",
+          "url": "https://www.reginaopera.org/images/tamagno.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/tamagno.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 300,
+            "height": 433
+          },
+          "tags": [
+            "jpeg"
+          ],
+          "captured_at": null,
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_9ff9915",
+          "type": "image",
+          "title": "toscacover",
+          "url": "https://www.reginaopera.org/images/toscacover.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/toscacover.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 346,
+            "height": 399
+          },
+          "tags": [
+            "jpeg",
+            "opera-tosca",
+            "cover"
+          ],
+          "captured_at": null,
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_3105d24c",
+          "type": "image",
+          "title": "traviata 2013 01",
+          "url": "https://www.reginaopera.org/images/traviata_2013_01.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/traviata_2013_01.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 800,
+            "height": 531
+          },
+          "tags": [
+            "opera-traviata",
+            "jpeg"
+          ],
+          "captured_at": "2013-01-01T00:00:00+00:00",
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_3c2256f1",
+          "type": "image",
+          "title": "traviata 2013 01",
+          "url": "https://www.reginaopera.org/images/traviata_2013_01_sm.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/traviata_2013_01_sm.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 200,
+            "height": 132
+          },
+          "tags": [
+            "opera-traviata",
+            "jpeg"
+          ],
+          "captured_at": "2013-01-01T00:00:00+00:00",
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_1798ba83",
+          "type": "image",
+          "title": "traviata 2013 02",
+          "url": "https://www.reginaopera.org/images/traviata_2013_02.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/traviata_2013_02.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 800,
+            "height": 531
+          },
+          "tags": [
+            "opera-traviata",
+            "jpeg"
+          ],
+          "captured_at": "2013-01-01T00:00:00+00:00",
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_795e6b99",
+          "type": "image",
+          "title": "traviata 2013 02",
+          "url": "https://www.reginaopera.org/images/traviata_2013_02_sm.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/traviata_2013_02_sm.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 200,
+            "height": 132
+          },
+          "tags": [
+            "opera-traviata",
+            "jpeg"
+          ],
+          "captured_at": "2013-01-01T00:00:00+00:00",
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_d285d56d",
+          "type": "image",
+          "title": "traviata 2013 03",
+          "url": "https://www.reginaopera.org/images/traviata_2013_03.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/traviata_2013_03.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 800,
+            "height": 531
+          },
+          "tags": [
+            "opera-traviata",
+            "jpeg"
+          ],
+          "captured_at": "2013-01-01T00:00:00+00:00",
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_7882da91",
+          "type": "image",
+          "title": "traviata 2013 03",
+          "url": "https://www.reginaopera.org/images/traviata_2013_03_sm.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/traviata_2013_03_sm.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 200,
+            "height": 132
+          },
+          "tags": [
+            "opera-traviata",
+            "jpeg"
+          ],
+          "captured_at": "2013-01-01T00:00:00+00:00",
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_a96b4532",
+          "type": "image",
+          "title": "traviata 2013 04",
+          "url": "https://www.reginaopera.org/images/traviata_2013_04.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/traviata_2013_04.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 800,
+            "height": 531
+          },
+          "tags": [
+            "opera-traviata",
+            "jpeg"
+          ],
+          "captured_at": "2013-01-01T00:00:00+00:00",
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_bd9661fd",
+          "type": "image",
+          "title": "traviata 2013 04",
+          "url": "https://www.reginaopera.org/images/traviata_2013_04_sm.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/traviata_2013_04_sm.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 200,
+            "height": 132
+          },
+          "tags": [
+            "opera-traviata",
+            "jpeg"
+          ],
+          "captured_at": "2013-01-01T00:00:00+00:00",
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_19bc5d72",
+          "type": "image",
+          "title": "tricks",
+          "url": "https://www.reginaopera.org/images/tricks.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/tricks.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 893,
+            "height": 1155
+          },
+          "tags": [
+            "jpeg"
+          ],
+          "captured_at": null,
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_cf2f4d4e",
+          "type": "image",
+          "title": "twitter logo sm",
+          "url": "https://www.reginaopera.org/images/twitter-logo-sm.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/twitter-logo-sm.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 53,
+            "height": 30
+          },
+          "tags": [
+            "logo",
+            "icon",
+            "jpeg"
+          ],
+          "captured_at": null,
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_88ce465e",
+          "type": "image",
+          "title": "verdi",
+          "url": "https://www.reginaopera.org/images/verdi.gif",
+          "thumbnail_url": "https://www.reginaopera.org/images/verdi.gif",
+          "mime_type": "image/gif",
+          "dimensions": {
+            "width": 300,
+            "height": 392
+          },
+          "tags": [
+            "gif"
+          ],
+          "captured_at": null,
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_8deaf68",
+          "type": "image",
+          "title": "winners logo 2025",
+          "url": "https://www.reginaopera.org/images/winners_logo_2025.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/winners_logo_2025.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 473,
+            "height": 414
+          },
+          "tags": [
+            "logo",
+            "jpeg"
+          ],
+          "captured_at": "2025-01-01T00:00:00+00:00",
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_d1019447",
+          "type": "image",
+          "title": "x logo black sm",
+          "url": "https://www.reginaopera.org/images/x-logo-black-sm.png",
+          "thumbnail_url": "https://www.reginaopera.org/images/x-logo-black-sm.png",
+          "mime_type": "image/png",
+          "dimensions": {
+            "width": 53,
+            "height": 30
+          },
+          "tags": [
+            "logo",
+            "icon",
+            "png"
+          ],
+          "captured_at": null,
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        },
+        {
+          "media_id": "med_d53b0d18",
+          "type": "image",
+          "title": "x logo black",
+          "url": "https://www.reginaopera.org/images/x-logo-black_sm.jpg",
+          "thumbnail_url": "https://www.reginaopera.org/images/x-logo-black_sm.jpg",
+          "mime_type": "image/jpeg",
+          "dimensions": {
+            "width": 53,
+            "height": 30
+          },
+          "tags": [
+            "logo",
+            "icon",
+            "jpeg"
+          ],
+          "captured_at": null,
+          "source": {
+            "provider": "reginaopera.org",
+            "attribution": "Regina Opera"
+          }
+        }
+      ]
+    }
+  ]
+}

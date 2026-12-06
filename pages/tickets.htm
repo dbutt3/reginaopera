@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Order Tickets | Regina Opera Company</title>
+
+  <!-- Montserrat Font (Google Fonts) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --regina-navy: #14213d;
+      --regina-red: #9b2226;
+      --regina-gold: #c9a227;
+      --regina-light: #f8f9fa;
+      --regina-border: #e2e8f0;
+      --text-dark: #1a1a1a;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Montserrat', sans-serif;
+      color: var(--text-dark);
+      margin: 0;
+      line-height: 1.6;
+      background-color: #ffffff;
+    }
+
+    a {
+      color: var(--regina-navy);
+    }
+
+    a:hover {
+      color: var(--regina-red);
+    }
+
+    /* --- CONTAINER STACK --- */
+    .regina-container {
+      max-width: 960px;
+      margin: 40px auto;
+      padding: 0 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 28px;
+    }
+
+    .season-page-banner {
+      background: var(--regina-navy);
+      color: #ffffff;
+      padding: 36px 28px;
+      border-radius: 4px;
+      border-bottom: 4px solid var(--regina-gold);
+      text-align: center;
+    }
+
+    .season-page-banner h1 {
+      font-size: 2rem;
+      font-weight: 800;
+      margin: 0 0 6px;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+
+    .season-page-banner .season-years {
+      font-size: 1.35rem;
+      font-weight: 700;
+      color: var(--regina-gold);
+      margin: 0 0 14px;
+    }
+
+    .season-jump-links {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      font-size: 0.9rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    .season-jump-links a {
+      color: #ffffff;
+      text-decoration: none;
+      padding: 6px 14px;
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      border-radius: 3px;
+      transition: all 0.2s ease;
+    }
+
+    .season-jump-links a:hover {
+      background: var(--regina-gold);
+      border-color: var(--regina-gold);
+      color: var(--regina-navy);
+    }
+
+    .regina-card {
+      background: #ffffff;
+      border: 1px solid var(--regina-border);
+      padding: 32px;
+      border-radius: 4px;
+    }
+
+    .regina-card.featured-show {
+      border-top: 4px solid var(--regina-red);
+      background: var(--regina-light);
+    }
+
+    .regina-card.navy-accent {
+      border-top: 4px solid var(--regina-navy);
+    }
+
+    .regina-card.funding-box {
+      background: var(--regina-light);
+      border: 2px solid var(--regina-navy);
+      font-size: 0.92rem;
+    }
+
+    .section-title {
+      font-size: 1.5rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--regina-navy);
+      margin: 0 0 12px;
+      padding-bottom: 10px;
+      border-bottom: 2px solid var(--regina-gold);
+    }
+
+    .tagline-banner {
+      font-weight: 700;
+      font-size: 0.96rem;
+      text-align: center;
+      color: var(--regina-navy);
+      background: #ffffff;
+      padding: 14px 18px;
+      border-left: 4px solid var(--regina-gold);
+      margin-bottom: 24px;
+      border-radius: 3px;
+    }
+
+    .show-title {
+      font-size: 1.75rem;
+      font-weight: 800;
+      margin: 0 0 8px;
+      letter-spacing: 0.03em;
+    }
+
+    .show-title a {
+      color: var(--regina-red);
+      text-decoration: none;
+    }
+
+    .show-title a:hover {
+      text-decoration: underline;
+    }
+
+    .sub-event-box {
+      background: #ffffff;
+      border: 1px solid var(--regina-border);
+      border-left: 4px solid var(--regina-gold);
+      padding: 16px 20px;
+      margin: 18px 0;
+      border-radius: 3px;
+    }
+
+    .review-item {
+      border-left: 3px solid var(--regina-gold);
+      padding-left: 16px;
+      margin-bottom: 22px;
+    }
+
+    .review-item:last-child {
+      margin-bottom: 0;
+    }
+
+    .review-item h3 {
+      margin: 0 0 6px;
+      font-size: 1.15rem;
+      font-weight: 800;
+      color: var(--regina-navy);
+    }
+
+    .review-item p {
+      margin: 0 0 6px;
+    }
+
+    .btn-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 18px;
+    }
+
+    .btn-outline {
+      display: inline-block;
+      padding: 8px 18px;
+      border: 2px solid var(--regina-navy);
+      color: var(--regina-navy);
+      font-weight: 700;
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      text-decoration: none;
+      border-radius: 3px;
+      transition: all 0.2s ease;
+    }
+
+    .btn-outline:hover {
+      background: var(--regina-navy);
+      color: #ffffff;
+    }
+
+    .btn-solid-red {
+      display: inline-block;
+      padding: 8px 18px;
+      border: 2px solid var(--regina-red);
+      background: var(--regina-red);
+      color: #ffffff;
+      font-weight: 700;
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      text-decoration: none;
+      border-radius: 3px;
+      transition: all 0.2s ease;
+    }
+
+    .btn-solid-red:hover {
+      background: #7d1b1e;
+      border-color: #7d1b1e;
+      color: #ffffff;
+    }
+
+    .center {
+      text-align: center;
+    }
+
+    /* Ticket price table styling */
+    .price-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 16px 0;
+      font-size: 0.95rem;
+    }
+
+    .price-table th {
+      background: var(--regina-navy);
+      color: #ffffff;
+      padding: 10px 14px;
+      text-align: left;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+      font-size: 0.85rem;
+    }
+
+    .price-table td {
+      padding: 10px 14px;
+      border-bottom: 1px solid var(--regina-border);
+    }
+
+    .price-table tr:last-child td {
+      border-bottom: none;
+    }
+
+    .price-table .highlight-price {
+      font-weight: 800;
+      color: var(--regina-red);
+    }
+
+    @media (max-width: 650px) {
+      .season-page-banner h1 {
+        font-size: 1.5rem;
+      }
+      .regina-card {
+        padding: 22px;
+      }
+      .price-table th,
+      .price-table td {
+        padding: 8px 10px;
+        font-size: 0.85rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <main class="regina-container">
+
+    <!-- PAGE TITLE & JUMP LINKS -->
+    <div class="season-page-banner">
+      <h1>ORDER TICKETS</h1>
+      <p class="season-years">57th Season (2026–2027)</p>
+      <nav class="season-jump-links" aria-label="Ticket Page Sections">
+        <a href="#BuyOnline">Buy Online</a>
+        <a href="#Prices">Ticket Prices</a>
+        <a href="#Seating">Seating</a>
+        <a href="#AtDoor">At the Door</a>
+      </nav>
+    </div>
+
+    <!-- 1. BUY TICKETS ONLINE -->
+    <section id="BuyOnline" class="regina-card featured-show">
+      <h2 class="section-title">BUY TICKETS ONLINE</h2>
+
+      <div class="tagline-banner">
+        Purchase tickets securely with a credit/debit card or PayPal.<br>
+        <a href="../info.htm">Full ticket information</a>
+      </div>
+
+      <h3 class="show-title"><a href="../butterfly.htm">MADAMA BUTTERFLY</a></h3>
+      <p style="margin: 0 0 12px; font-weight: 600;">
+        Nov. 7, 8, 14 &amp; 15, 2026, at 3 PM
+      </p>
+
+      <p style="margin: 0 0 16px;">
+        Click the button below to order tickets for <i>Madama Butterfly</i>. 
+        The ordering page will open in a new window or tab. Be sure to fill out the form completely.
+      </p>
+
+      <div class="btn-group">
+        <a class="btn-solid-red" href="../tickets.htm">Order Online</a>
+        <a class="btn-outline" href="../butterfly.htm">More Info</a>
+      </div>
+
+      <div class="sub-event-box" style="margin-top: 24px;">
+        <p style="margin: 0; font-weight: 700; color: var(--regina-red);">
+          Important Note
+        </p>
+        <p style="margin: 6px 0 0;">
+          You will only be buying tickets – <b>seats will not be reserved</b>. 
+          See <a href="#Seating">Seating and Reservations</a> below.
+        </p>
+        <p style="margin: 6px 0 0;">
+          A small processing fee is added to tickets purchased online.
+        </p>
+      </div>
+    </section>
+
+    <!-- 2. TICKET PRICES -->
+    <section id="Prices" class="regina-card navy-accent">
+      <h2 class="section-title">TICKET PRICES</h2>
+
+      <p style="font-weight: 600; margin-top: 0;">
+        Regina Opera remains the best opera bargain in town.
+      </p>
+
+      <h3 style="font-size: 1.2rem; font-weight: 800; color: var(--regina-navy); margin: 20px 0 10px;">
+        Opera Ticket Prices
+      </h3>
+
+      <table class="price-table">
+        <thead>
+          <tr>
+            <th>Category</th>
+            <th>Price</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>General Admission</td>
+            <td class="highlight-price">$25</td>
+          </tr>
+          <tr>
+            <td>Senior Citizens (age 60 and over)</td>
+            <td class="highlight-price">$20</td>
+          </tr>
+          <tr>
+            <td>College Students (age 25 and under)</td>
+            <td class="highlight-price">$20</td>
+          </tr>
+          <tr>
+            <td>Teens</td>
+            <td class="highlight-price">$5</td>
+          </tr>
+          <tr>
+            <td>Children (age 12 and under)</td>
+            <td class="highlight-price">FREE</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <p style="font-size: 0.9rem; margin: 12px 0 0;">
+        <b>TDF Vouchers accepted.</b>
+      </p>
+
+      <h3 style="font-size: 1.2rem; font-weight: 800; color: var(--regina-navy); margin: 24px 0 10px;">
+        Sunday Concert Ticket Prices
+      </h3>
+
+      <table class="price-table">
+        <thead>
+          <tr>
+            <th>Category</th>
+            <th>Price</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>General Admission (including senior citizens and college students)</td>
+            <td class="highlight-price">$15</td>
+          </tr>
+          <tr>
+            <td>Teens</td>
+            <td class="highlight-price">$5</td>
+          </tr>
+          <tr>
+            <td>Children (age 12 and under)</td>
+            <td class="highlight-price">FREE</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <p style="font-size: 0.9rem; margin: 16px 0 0;">
+        <a href="../info.htm">See full ticket information &rarr;</a>
+      </p>
+    </section>
+
+    <!-- 3. SEATING AND RESERVATIONS -->
+    <section id="Seating" class="regina-card navy-accent">
+      <h2 class="section-title">SEATING &amp; RESERVATIONS</h2>
+
+      <p style="margin-top: 0;">
+        <b>Seat reservations are limited to:</b>
+      </p>
+      <ul style="margin: 8px 0 16px; padding-left: 22px;">
+        <li>Groups of 15 or more</li>
+        <li>Regina Opera Guild members</li>
+        <li>Media representatives</li>
+      </ul>
+
+      <p style="margin-bottom: 18px;">
+        For reservation inquiries, e-mail 
+        <a href="mailto:reginaoperaco@gmail.com">reginaoperaco@gmail.com</a>.
+      </p>
+
+      <div class="sub-event-box">
+        <p style="margin: 0; font-weight: 700; color: var(--regina-red);">
+          All other seating is on a first-come, first-served basis.
+        </p>
+        <p style="margin: 6px 0 0;">
+          Online ticket buyers do not receive reserved seats. 
+          <a href="../info.htm#seating">Learn more about seating and reservations</a>.
+        </p>
+      </div>
+    </section>
+
+    <!-- 4. AT THE DOOR -->
+    <section id="AtDoor" class="regina-card">
+      <h2 class="section-title">AT THE DOOR</h2>
+
+      <p style="margin-top: 0;">
+        Tickets are also available at the door on the day of the performance.
+      </p>
+
+      <div class="sub-event-box">
+        <p style="margin: 0; font-weight: 700; color: var(--regina-red);">
+          Door Sales: Cash or Check Only
+        </p>
+        <p style="margin: 6px 0 0;">
+          We regret that we cannot accept credit or debit cards at the door 
+          – online purchases are the only way to pay by card.
+        </p>
+      </div>
+
+      <p style="margin: 16px 0 0;">
+        <b>All operas and Sunday concerts are performed at:</b><br>
+        Our Lady of Perpetual Help (OLPH) Catholic Academy of Brooklyn<br>
+        5902 Sixth Avenue (between 59th &amp; 60th Streets)<br>
+        Brooklyn, NY 11220
+      </p>
+
+      <div class="btn-group">
+        <a class="btn-outline" href="../olph.htm">Location &amp; Directions</a>
+        <a class="btn-outline" href="../info.htm">More Info</a>
+      </div>
+
+      <p style="font-size: 0.9rem; margin: 18px 0 0; color: #555;">
+        Ticket payments are not tax-deductible.
+      </p>
+    </section>
+
+  </main>
+
+</body>
+</html>

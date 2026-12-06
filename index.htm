@@ -3,437 +3,74 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- The loader will replace this with the page's title -->
   <title>Regina Opera Company</title>
+  <meta name="description" content="Regina Opera Company — Brooklyn's premier community opera company since 1970.">
 
-  <!-- Montserrat Font (Google Fonts) -->
+  <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,600;0,700;0,800;1,400&amp;display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="./static/styles.css">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
 
+  <!-- All shared CSS lives here now (moved out of the old index.htm <style> block) -->
+  <link rel="stylesheet" href="/static/styles.css">
+
+  <!-- Shell-only layout: pin footer to bottom, content stretches -->
+  <style>
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+      font-family: 'Montserrat', sans-serif;
+    }
+    #content {
+      flex: 1 0 auto;
+      width: 100%;
+    }
+    #site-footer { flex-shrink: 0; }
+
+    /* Optional: a tiny placeholder so the page doesn't look broken while partials load */
+    .shell-loading {
+      max-width: 960px;
+      margin: 60px auto;
+      padding: 0 24px;
+      text-align: center;
+      color: #666;
+      font-size: 0.95rem;
+    }
+  </style>
 </head>
 <body>
-<!-- TOP CONTAINER UTILITY BAR -->
-  <div class="top-utility-bar">
-    <div class="top-utility-inner">
-      
-      <!-- Left: Contact Info -->
-      <div class="top-info">
-        <a href="tel:718-259-2772"><span>718-259-2772</span></a>
-        <a href="mailto:info@reginaopera.org"><span>info@reginaopera.org</span></a>
-      </div>
 
-      <!-- Right: Socials + Utility Links -->
-      <div class="top-secondary-menu">
-        <ul class="top-social-icons">
-          <li><a href="https://www.facebook.com/pages/Regina-Opera-Company/195477883809532?ref=ts&amp;fref=ts" target="_blank" rel="noopener">Facebook</a></li>
-          <li><a href="https://x.com/ReginaOperaCo" target="_blank" rel="noopener">X</a></li>
-          <li><a href="https://www.instagram.com/reginaoperacompany" target="_blank" rel="noopener">Instagram</a></li>
-          <li><a href="https://www.youtube.com/user/ReginaOpera" target="_blank" rel="noopener" aria-label="YouTube">YouTube</a></li>
-        </ul>
+  <!-- ===== MOUNT POINTS — filled in by /static/include.js ===== -->
 
-        <ul class="top-secondary-nav">
-          <li><a href="tickets.htm">Tickets</a></li>
-          <li><a href="give.htm">Donate</a></li>
-          <li><a href="./pages/season.htm">Season</a></li>
-          <li><a href="contact.htm">Contact</a></li>
-        </ul>
-      </div>
+  <!-- 1. Utility bar (top-of-page strip from old index.htm) -->
+  <div id="utility-bar"></div>
 
-    </div>
-  </div>
-  <!-- HEADER -->
-  <header class="gg-header">
-    <div class="gg-header-inner">
-      <!-- Left: Regina Logo -->
-      <div class="gg-logo">
-        <a href="index.htm" aria-label="Regina Opera Home Page">
-          <img alt="Regina Opera Company" src="https://www.reginaopera.org/images/Regina-Logo-HiRes-White-Small.jpg">
-        </a>
-      </div>
+  <!-- 2. Site header (logo + primary nav) -->
+  <div id="site-header"></div>
 
-      <!-- Right: Two-Tier Navigation -->
-      <div class="gg-nav-stack">
-                <!-- Main Dropdown Bar -->
-        <nav aria-label="Main Navigation">
-          <ul class="gg-primary-nav">
-            <li>
-              <a href="tickets.htm">Tickets ▾</a>
-              <ul class="gg-dropdown">
-                <li><a href="tickets.htm">Buy Tickets</a></li>
-                <li><a href="info.htm">Ticket &amp; General Info</a></li>
-                <li><a href="accessibility.htm">Accessibility</a></li>
-              </ul>
-            </li>
-            <li>
-              <a href="./pages/season.htm">Season ▾</a>
-              <ul class="gg-dropdown">
-                <li><a href="./pages/season.htm">2026–2027 Season</a></li>
-                <li><a href="butterfly.htm">Madama Butterfly</a></li>
-                <li><a href="onlineperformances.htm">Free Online Performances</a></li>
-              </ul>
-            </li>
-            <li>
-              <a href="olph.htm">Your Visit ▾</a>
-              <ul class="gg-dropdown">
-                <li><a href="olph.htm">Directions (OLPH)</a></li>
-                <li><a href="accessibility.htm">Venue Accessibility</a></li>
-                <li><a href="info.htm">Visitor Info</a></li>
-              </ul>
-            </li>
-            <li>
-              <a href="staff.htm">Company ▾</a>
-              <ul class="gg-dropdown">
-                <li><a href="staff.htm">About &amp; Staff</a></li>
-                <li><a href="auditions.htm">Auditions</a></li>
-                <li><a href="synopses.htm">Synopses</a></li>
-                <li><a href="contact.htm">Contact Us</a></li>
-              </ul>
-            </li>
-            <li>
-              <a href="give.htm">Support ▾</a>
-              <ul class="gg-dropdown">
-                <li><a href="give.htm">Give!</a></li>
-                <li><a href="thankyou.htm">Donors</a></li>
-                <li><a href="https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&amp;hosted_button_id=WMA2FLRPTG6ZU" target="_blank" rel="noopener">Donate via PayPal</a></li>
-              </ul>
-            </li>
-          </ul>
-        </nav>
-      </div>
-    </div>
-  </header>
-<!-- FULL-WIDTH HERO SLIDESHOW -->
-  <section class="regina-hero-slider" aria-label="Featured Highlights">
-    
-    <!-- Slide 1: Madama Butterfly -->
-    <div class="regina-slide active" style="background-image: url("/media/OLPH_Auditorium_Seats.jpg");">
-      <div class="regina-slide-inner">
-        <h2 class="regina-slide-title"><a href="butterfly.htm">Madama Butterfly</a></h2>
-        <div class="regina-slide-content">
-          <p>Nov. 7, 8, 14, &amp; 15 at 3 PM &bull; Fully Staged with Orchestra &amp; English Supertitles</p>
-        </div>
-        <a class="regina-slide-btn" href="tickets.htm">Buy Tickets</a>
-      </div>
-    </div>
-
-    <!-- Slide 2: Best of Brooklyn Nomination -->
-    <div class="regina-slide" style="background-image: url('images/OLPH_01_500.jpg');">
-      <div class="regina-slide-inner">
-        <h2 class="regina-slide-title"><a href="https://bestofbk.com" target="_blank" rel="noopener">Best of Brooklyn 2027 Nominee</a></h2>
-        <div class="regina-slide-content">
-          <p>We’ve been nominated for Best Concert Venue! Help keep our winning streak going by voting daily at bestofbk.com.</p>
-        </div>
-        <a class="regina-slide-btn" href="https://bestofbk.com" target="_blank" rel="noopener">Vote Today</a>
-      </div>
-    </div>
-
-    <!-- Slide 3: Support / Give -->
-    <div class="regina-slide" style="background-image: url('images/OLPH_01_500.jpg');">
-      <div class="regina-slide-inner">
-        <h2 class="regina-slide-title"><a href="give.htm">56 Years of Opera for Everyone</a></h2>
-        <div class="regina-slide-content">
-          <p>Great opera, affordable tickets, and free community concerts in Sunset Park, Brooklyn—made possible by donors like you.</p>
-        </div>
-        <a class="regina-slide-btn" href="give.htm">Give Today</a>
-      </div>
-    </div>
-
-    <!-- Slide 4: Free Online Performances -->
-    <div class="regina-slide" style="background-image: url('images/OLPH_01_500.jpg');">
-      <div class="regina-slide-inner">
-        <h2 class="regina-slide-title"><a href="onlineperformances.htm">Free Online Performances</a></h2>
-        <div class="regina-slide-content">
-          <p>Watch full open rehearsals, vocal concerts, and archival productions from the comfort of home.</p>
-        </div>
-        <a class="regina-slide-btn" href="onlineperformances.htm">Watch Now</a>
-      </div>
-    </div>
-
-    <!-- Arrows -->
-    <button class="slider-arrow prev" aria-label="Previous slide" onclick="changeSlide(-1)">&#10094;</button>
-    <button class="slider-arrow next" aria-label="Next slide" onclick="changeSlide(1)">&#10095;</button>
-
-    <!-- Dots -->
-    <div class="slider-dots">
-      <button class="slider-dot active" aria-label="Slide 1" onclick="goToSlide(0)"></button>
-      <button class="slider-dot" aria-label="Slide 2" onclick="goToSlide(1)"></button>
-      <button class="slider-dot" aria-label="Slide 3" onclick="goToSlide(2)"></button>
-      <button class="slider-dot" aria-label="Slide 4" onclick="goToSlide(3)"></button>
-    </div>
-
-  </section>
-  <!-- MAIN CONTENT -->
-  <main class="regina-container">
-    <div class="regina-main-grid">
-
-      <!-- LEFT COLUMN -->
-      <div class="regina-col">
-        <div class="tagline-banner">
-          GREAT OPERA<br>
-          AFFORDABLE TICKETS<br>
-          ENGLISH SUPERTITLES<br>
-          ACCESSIBLE THEATER
-        </div>
-
-        <div class="center">
-          <img alt="OLPH auditorium" src="images/OLPH_01_500.jpg">
-        </div>
-
-        <div class="regina-card">
-          <div class="review-item">
-            <p>“Outstanding ... The Regina Opera Company, a musical diamond in the crown of opera.”</p>
-            <a href="http://www.homereporternews.com/opinion/a-view-from-the-cliff-regina-opera-presents-la-traviata/article_7cedfd36-ce1d-11e2-9927-001a4bcf887a.html">
-              Cliff Kasden, <i>Home Reporter</i>
-            </a>
-          </div>
-
-          <div class="review-item">
-            <p>“When the curtain opened ... the magic began.”</p>
-            <a href="http://www.brooklyneagle.com/articles/regina-opera-presents-verdi%E2%80%99s-la-traviata%E2%80%99-season-finale-2013-06-13-163000">
-              Nino Pantano, <i>Brooklyn Daily Eagle</i>
-            </a>
-          </div>
-
-          <div class="review-item" style="margin-bottom:0;">
-            <p lang="es">“Cuando el telón de felpa roja se abrió ... comenzó la magia.”</p>
-            <a lang="es" href="Traviata2013_ElBarrioreview.pdf">
-              Nino Pantano y Hector Sermeño, <i>El Barrio News</i>
-            </a> <small>(PDF in Spanish)</small>
-          </div>
-        </div>
-
-        <div class="regina-card center">
-          <p><b>We've been nominated for Best of Brooklyn 2027 - Concert Venue! Please keep our winning streak going by voting daily at <a href="https://bestofbk.com">bestofbk.com</a>!</b></p>
-          <a href="https://bestofbk.com">
-            <img alt="Best of Brooklyn 2027 Nominated" src="images/BestOfBrooklyn_Nom_logo_2027.jpg" style="max-width: 320px;">
-          </a>
-        </div>
-      </div>
-
-      <!-- RIGHT COLUMN -->
-      <div class="regina-col">
-        <div class="regina-card featured-show">
-          <h1 class="show-title"><a href="butterfly.htm">MADAMA BUTTERFLY</a></h1>
-          <p style="font-size: 1.15rem; font-weight: 600; margin: 0;">Nov. 7, 8, 14, &amp; 15 at 3 PM</p>
-          <a class="btn-outline" href="Butterfly%202026%20Program%20FINAL.pdf">Program PDF</a>
-        </div>
-
-        <div class="regina-card center">
-          <img alt="Bloomberg Connects logo" src="images/BloombergConnects_PrimaryWordmark_Black_lg.jpg" style="width: 200px; margin-bottom: 12px;">
-          <p><b>Check out our new Digital Guide on the Bloomberg Connects app!<br>
-          Use the camera on your mobile device to scan the QR code below:</b></p>
-          <img alt="Bloomberg Connects QR Code" src="images/reginaOperaCompany_digital_website.black.png" style="width: 150px;">
-        </div>
-
-        <div class="regina-card">
-          <h2 style="margin-top: 0; font-size: 1.35rem; color: var(--regina-navy);">See why our fans and the critics love us!</h2>
-
-          <div class="review-item">
-            <p>“A splendid foray into the space where the worldly and heavenly meet.”</p>
-            <a href="https://stagefiend.net/regina-opera-company-2026-review-suor-angelica/"><i>StageFiend</i></a>
-          </div>
-
-          <div class="review-item">
-            <p>“For 56 years, the Regina Opera Company has been a hidden gem in my Sunset Park neighborhood, quietly proving that world-class, fully staged opera is for everyone.”</p>
-            <a href="Suor%20Angelica%202026%20-%20Sunset%20Park%20Sun%20article.pdf">
-              Angela S., “Opera for All: Inside Sunset Park’s 56-Year Community Treasure, the Regina Opera,” <i>Sunset Park Sun</i>
-            </a> <small>(PDF)</small>
-          </div>
-
-          <div class="review-item">
-            <p>“We greatly appreciate Regina Opera for giving us traditional opera, and so did the most enthusiastic audience.”</p>
-            <a href="https://www.vocedimeche.reviews/2024/05/an-authentic-lucia-at-regina-opera.html">
-              Meche Kroop, “An Authentic Lucia at Regina Opera,” <i>Voce di Meche</i>
-            </a>
-          </div>
-
-          <div class="review-item" style="margin-bottom: 0;">
-            <p>“Why did it take me 54 years to go hear the Regina Opera Company?”</p>
-            <a href="https://www.star-revue.com/why-did-it-take-me-54-years-to-go-hear-the-regina-opera-company-by-george-fiala/">
-              George Fiala, <i>Red Hook Star-Revue</i>
-            </a>
-          </div>
-        </div>
-
-        <div class="regina-card center">
-          <h2 style="margin-top: 0; font-size: 1.35rem; color: var(--regina-navy);">New Videos!</h2>
-          <div class="video-wrapper">
-            <iframe src="https://www.youtube.com/embed/d29Fimol3oA?si=nozxJ3PoLdF2AX_j" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen=""></iframe>
-          </div>
-          <p style="margin-top: 16px;"><b>Our 2026 free open piano dress rehearsal of <i>Suor Angelica</i> and a <a href="https://youtu.be/SHRspvViA50?si=FDutMnQl8piyfXxO">free vocal concert</a> performed the same day</b></p>
-          <a class="btn-outline" href="onlineperformances.htm">Enjoy All Our Free Online Performances</a>
-        </div>
-      </div>
-
-    </div>
-
-    <!-- ADDITIONAL FEATURED VIDEOS -->
-    <div class="extra-videos-grid">
-      <div class="regina-card center">
-        <p style="margin-top: 0;"><b>Regina Opera premieres young composer’s work</b></p>
-        <div class="video-wrapper">
-          <iframe src="https://www.youtube.com/embed/w2WmY3fBg0c" title="Regina Opera premieres young composer's work" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen=""></iframe>
-        </div>
-      </div>
-
-      <div class="regina-card center">
-        <p style="margin-top: 0;"><b>Regina Opera on Currents NY</b></p>
-        <div class="video-wrapper">
-          <iframe src="https://www.youtube.com/embed/RGdctk9Hp5c" title="Regina Opera on Currents NY" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen=""></iframe>
-        </div>
-      </div>
-    </div>
-
-    <!-- PARTNER & AFFILIATION LOGOS -->
-    <div class="partners-bar">
-      <img alt="Bloomberg Connects" src="images/BloombergConnects_PrimaryWordmark_Black_sm.jpg">
-      <a href="http://www.ibrooklyn.com" target="_blank" rel="noopener">
-        <img alt="Brooklyn Chamber of Commerce" src="images/brooklynchamberlogo.jpg">
-      </a>
-      <a href="http://nyoperaalliance.org" target="_blank" rel="noopener">
-        <img alt="NYOA logo" src="images/NYOA_logo_sm.jpg">
-      </a>
-      <a href="https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&amp;hosted_button_id=WMA2FLRPTG6ZU" target="_blank" rel="noopener">
-        <img alt="Donate online via PayPal" src="images/Donate_Now_sm.jpg">
-      </a>
-      <a href="tickets.htm">
-        <img alt="Buy tickets" src="images/buy-tickets_sm.jpg">
-      </a>
-    </div>
+  <!-- 3. Page content (injected from /pages/<name>.htm) -->
+  <main id="content">
+    <p class="shell-loading">Loading…</p>
   </main>
 
-<!-- FOOTER -->
-  <footer class="regina-footer">
-    <div class="footer-widgets-grid">
+  <!-- 4. Footer -->
+  <div id="site-footer"></div>
 
-      <!-- Column 1: Where to Find Us -->
-      <div class="footer-widget-col">
-        <h3>Where to Find Us</h3>
-        <div class="footer-divider"></div>
-        <p style="margin: 0;">
-          <a href="tel:718-259-2772"><b>718-259-2772</b></a><br>
-          <a href="mailto:info@reginaopera.org">info@reginaopera.org</a>
-        </p>
-        <div class="footer-divider short"></div>
-        <p style="margin: 0;">
-          <b>Performance Venue:</b><br>
-          Our Lady of Perpetual Help<br>
-          Catholic Academy of Brooklyn<br>
-          5902 6th Avenue, Brooklyn, NY 11220<br>
-          <a href="olph.htm">Directions &amp; Subway Info</a>
-          <div class="footer-divider short"></div>
-        <p style="margin: 0;">
-          <b>Mailing Address:</b><br>
-          Regina Opera Company<br>
-          P.O. Box 150253<br>
-          Brooklyn, New York 11215<br>
-        </p>
-      </div>
-
-      <!-- Column 2: Supported in Part by -->
-      <div class="footer-widget-col">
-        <h3>Supported in Part by</h3>
-        <div class="footer-divider"></div>
-        <p style="font-size: 0.83rem; margin: 0 0 12px;">
-          Regina Opera programs are supported, in part, by public funds from the New York City Department of Cultural Affairs, in partnership with the City Council. Major support is provided by New York City Council Members Alexa Avilés and Justin Brannan.
-        </p>
-        <div class="footer-divider short"></div>
-        <p style="font-size: 0.83rem; margin: 0 0 12px;">
-          Regina Opera Company’s programs are made possible by the New York State Council on the Arts with the support of the Office of the Governor and the New York State Legislature.
-        </p>
-        <p style="margin: 0;">
-          And donations from people like you.<br>
-          <a href="give.htm"><b>Donate today</b></a> &bull; <a href="thankyou.htm">Our Donors</a>
-        </p>
-      </div>
-
-      <!-- Column 3: Sign Up for Our Newsletter -->
-      <div class="footer-widget-col">
-        <h3>Sign Up for Our Newsletter</h3>
-        <div class="footer-divider"></div>
-        <p style="margin: 0 0 18px;">
-          Sign up to get season announcements, concert dates, and news delivered to your inbox.
-        </p>
-        <!-- Replace action URL below with Regina Opera's mailing list link if you use Constant Contact/Mailchimp -->
-        <form action="contact.htm" method="get">
-          <button type="submit" class="footer-subscribe-btn">Subscribe</button>
-        </form>
-      </div>
-
+  <!-- Fallback for users with JS disabled -->
+  <noscript>
+    <div style="max-width:960px;margin:40px auto;padding:24px;border:2px solid #9b2226;border-radius:4px;">
+      <h2 style="margin-top:0;color:#9b2226;">JavaScript is required</h2>
+      <p>This site uses JavaScript to assemble the page. Please enable JavaScript, or
+      visit our <a href="/info.htm">information page</a> for details.</p>
     </div>
+  </noscript>
 
-    <!-- Bottom Accessibility Policy & Copyright -->
-    <div class="footer-bottom-meta">
-      <div class="footer-accessibility">
-        <p class="center" style="margin-top: 0;"><b>WEB ACCESSIBILITY POLICY</b></p>
-        <p>
-          At Regina Opera, we are committed to web accessibility. It is our policy to ensure that all people,
-          including those with disabilities, have full and equal access to our digital offerings. To that end, we have undergone training on web accessibility and have implemented changes to our website to make it as accessible
-          as we can. We will continue to make good-faith efforts to employ web accessibility best practices and to comply with federal, state, and local laws.
-          If you know of a way in which we can improve the accessibility of our website, please <a href="contact.htm">contact us</a>.
-        </p>
-        <p style="margin-bottom: 0;">
-          Please also see <a href="accessibility.htm">this page</a> for information about physical accessibility at our main performance venue, Our Lady of Perpetual Help Catholic Academy of Brooklyn.
-        </p>
-      </div>
-
-      <div class="center">
-        <p style="margin: 0;">
-          On the web since March 17, 1997<br>
-          Last revised: November 11, 2026<br>
-          All content &copy; 1997–2026 Regina Opera Company (except where otherwise noted)
-        </p>
-      </div>
-    </div>
-  </footer>
-
-
-<script>
-    let currentSlide = 0;
-    const slides = document.querySelectorAll('.regina-slide');
-    const dots = document.querySelectorAll('.slider-dot');
-    const sliderContainer = document.querySelector('.regina-hero-slider');
-    let slideTimer;
-
-    function showSlide(index) {
-      if (index >= slides.length) currentSlide = 0;
-      else if (index < 0) currentSlide = slides.length - 1;
-      else currentSlide = index;
-
-      slides.forEach((slide, i) => {
-        slide.classList.toggle('active', i === currentSlide);
-      });
-      dots.forEach((dot, i) => {
-        dot.classList.toggle('active', i === currentSlide);
-      });
-    }
-
-    function changeSlide(step) {
-      showSlide(currentSlide + step);
-      resetTimer();
-    }
-
-    function goToSlide(index) {
-      showSlide(index);
-      resetTimer();
-    }
-
-    function startTimer() {
-      slideTimer = setInterval(() => {
-        showSlide(currentSlide + 1);
-      }, 7000); // Matches et_slider_speed_7000 (7 seconds)
-    }
-
-    function resetTimer() {
-      clearInterval(slideTimer);
-      startTimer();
-    }
-
-    // Pause auto-scroll on mouse hover
-    sliderContainer.addEventListener('mouseenter', () => clearInterval(slideTimer));
-    sliderContainer.addEventListener('mouseleave', startTimer);
-
-    startTimer();
-  </script>
+  <!-- Loader: fetches partials + page content -->
+  <script src="/static/include.js"></script>
 </body>
+</html>
