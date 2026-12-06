@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Opera Synopses | Regina Opera Company</title>
+
+  <!-- Montserrat Font (Google Fonts) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --regina-navy: #14213d;
+      --regina-red: #9b2226;
+      --regina-gold: #c9a227;
+      --regina-light: #f8f9fa;
+      --regina-border: #e2e8f0;
+      --text-dark: #1a1a1a;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Montserrat', sans-serif;
+      color: var(--text-dark);
+      margin: 0;
+      line-height: 1.6;
+      background-color: #ffffff;
+    }
+
+    a {
+      color: var(--regina-navy);
+    }
+
+    a:hover {
+      color: var(--regina-red);
+    }
+
+    /* --- CONTAINER STACK --- */
+    .regina-container {
+      max-width: 960px;
+      margin: 40px auto;
+      padding: 0 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 28px;
+    }
+
+    .page-banner {
+      background: var(--regina-navy);
+      color: #ffffff;
+      padding: 36px 28px;
+      border-radius: 4px;
+      border-bottom: 4px solid var(--regina-gold);
+      text-align: center;
+    }
+
+    .page-banner h1 {
+      font-size: 2rem;
+      font-weight: 800;
+      margin: 0;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+
+    .regina-card {
+      background: #ffffff;
+      border: 1px solid var(--regina-border);
+      padding: 32px;
+      border-radius: 4px;
+    }
+
+    .regina-card.navy-top {
+      border-top: 4px solid var(--regina-navy);
+    }
+
+    .regina-card.gold-top {
+      border-top: 4px solid var(--regina-gold);
+      background: var(--regina-light);
+    }
+
+    .intro-grid {
+      display: grid;
+      grid-template-columns: 280px 1fr;
+      gap: 28px;
+      align-items: center;
+    }
+
+    .intro-grid img {
+      width: 100%;
+      height: auto;
+      border-radius: 4px;
+      display: block;
+    }
+
+    .britannica-banner {
+      background: #ffffff;
+      border-left: 4px solid var(--regina-gold);
+      padding: 14px 18px;
+      margin-bottom: 16px;
+      font-weight: 700;
+      border-radius: 3px;
+    }
+
+    .section-header-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 16px;
+      padding-bottom: 12px;
+      margin-bottom: 20px;
+      border-bottom: 2px solid var(--regina-gold);
+    }
+
+    .section-title {
+      font-size: 1.4rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--regina-navy);
+      margin: 0;
+    }
+
+    .synopses-search {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 0.9rem;
+      padding: 8px 14px;
+      border: 1px solid var(--regina-border);
+      border-radius: 3px;
+      min-width: 240px;
+    }
+
+    .synopses-search:focus {
+      outline: none;
+      border-color: var(--regina-navy);
+    }
+
+    .synopses-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      columns: 2;
+      column-gap: 40px;
+    }
+
+    .synopses-list li {
+      break-inside: avoid;
+      padding: 7px 0 7px 14px;
+      border-left: 3px solid var(--regina-gold);
+      margin-bottom: 8px;
+    }
+
+    .synopses-list li a {
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    .synopses-list li a:hover {
+      color: var(--regina-red);
+      text-decoration: underline;
+    }
+
+    @media (max-width: 720px) {
+      .intro-grid {
+        grid-template-columns: 1fr;
+      }
+      .intro-grid img {
+        max-width: 320px;
+        margin: 0 auto;
+      }
+      .synopses-list {
+        columns: 1;
+      }
+      .regina-card {
+        padding: 22px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <main class="regina-container">
+
+    <!-- PAGE BANNER -->
+    <div class="page-banner">
+      <h1 id="page-title">OPERA SYNOPSES</h1>
+    </div>
+
+    <!-- INTRO & BRITANNICA FEATURE CARD -->
+    <section class="regina-card gold-top">
+      <div class="intro-grid">
+        <div>
+          <img id="hero-image" src="../images/hoffmann_story.jpg" alt="Tales of Hoffmann 2011; Hoffmann asleep; photo by George Schowerer" title="Tales of Hoffmann 2011; photo by George Schowerer">
+        </div>
+        <div>
+          <div class="britannica-banner" id="britannica-highlight">
+            Our opera synopses are featured in the <a href="http://corporate.britannica.com/regina-opera-company/">Encyclopædia Britannica</a>!
+          </div>
+          <p id="intro-text">
+            Welcome to Regina Opera’s collection of opera synopses – the stories of all the different operas we’ve done in our over four decades of performing. Our original synopses are being featured in the Encyclopædia Britannica, which invited us to join its <a href="http://corporate.britannica.com/publishing-partner-program/">Publishing Partner Program</a>, a consortium of cultural and educational institutions who contribute their expertise to the encyclopædia.
+          </p>
+          <p id="permissions-text" style="margin-bottom: 0; font-size: 0.94rem;">
+            If you’d like to use a synopsis for your website or printed program, please send an e-mail to <a href="mailto:info@reginaopera.org">reginaoperaco@gmail.com</a> letting us know, and please be sure to credit Regina Opera and Linda Cantoni.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- DYNAMIC SYNOPSES DIRECTORY CARD -->
+    <section class="regina-card navy-top">
+      <div class="section-header-row">
+        <h2 class="section-title">REPERTOIRE SYNOPSES</h2>
+        <input type="search" id="synopsis-filter" class="synopses-search" placeholder="Filter operas..." aria-label="Filter opera synopses">
+      </div>
+
+      <ul id="synopses-list" class="synopses-list">
+        <li>Loading synopses...</li>
+      </ul>
+    </section>
+
+  </main>
+
+  <script>
+    (function () {
+      const listEl = document.getElementById('synopses-list');
+      const filterInput = document.getElementById('synopsis-filter');
+      let allSynopses = [];
+
+      function renderList(items) {
+        if (!items.length) {
+          listEl.innerHTML = '<li>No matching operas found.</li>';
+          return;
+        }
+
+        listEl.innerHTML = '';
+        items.forEach(item => {
+          const li = document.createElement('li');
+          const a = document.createElement('a');
+          a.href = item.href;
+
+          if (item.lang) {
+            const span = document.createElement('span');
+            span.setAttribute('lang', item.lang);
+            span.textContent = item.title;
+            a.appendChild(span);
+          } else {
+            a.textContent = item.title;
+          }
+
+          li.appendChild(a);
+          listEl.appendChild(li);
+        });
+      }
+
+      fetch('/static/synopses.json')
+        .then(res => {
+          if (!res.ok) throw new Error('Failed to load /static/synopses.json');
+          return res.json();
+        })
+        .then(data => {
+          if (data.page) {
+            document.getElementById('page-title').textContent = data.page.title;
+
+            if (data.page.heroImage) {
+              const img = document.getElementById('hero-image');
+              img.src = data.page.heroImage.src;
+              img.alt = data.page.heroImage.alt;
+              img.title = data.page.heroImage.title;
+            }
+          }
+
+          allSynopses = data.synopses || [];
+          renderList(allSynopses);
+        })
+        .catch(() => {
+          listEl.innerHTML = '<li>Unable to load synopses. Please serve this page via a local or web server so <code>/static/synopses.json</code> can be fetched.</li>';
+        });
+
+      filterInput.addEventListener('input', (e) => {
+        const query = e.target.value.trim().toLowerCase();
+        const filtered = allSynopses.filter(s => s.title.toLowerCase().includes(query));
+        renderList(filtered);
+      });
+    })();
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,41 @@
+# Environment variables and local secrets
+.env
+.env.*
+!.env.example
+!.env.template
+!.env.sample
+*.env
+*.env.local
+*.env.*.local
+
+# Secret / credential / key files
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+*.asc
+*secret*
+*secrets*
+*credential*
+*credentials*
+*private*key*
+id_rsa*
+id_ed25519*
+id_ecdsa*
+
+# Cloud & SDK credential files
+credentials.json
+service-account*.json
+*firebase*.json
+.aws/
+.gcloud/
+.azure/
+
+# Local config files often holding tokens
+config.local.*
+settings.local.*
+secrets.toml
+secrets.yaml
+secrets.yml

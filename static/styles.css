@@ -1,5 +1,3 @@
-
-  <style>
     :root {
       --regina-navy: #14213d;
       --regina-red: #9b2226;
@@ -102,9 +100,11 @@
     /* --- GLIMMERGLASS-STYLE HEADER --- */
     .gg-header {
       position:sticky;
+      width: 100%;
       top:0;
       background: #ffffff;
       border-bottom: 1px solid var(--regina-border);
+      z-index: 1000;
       padding: 0 24px;
     }
 
@@ -607,4 +607,4 @@
         gap: 32px;
       }
     }
-  </style>
+

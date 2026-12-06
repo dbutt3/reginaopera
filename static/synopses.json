@@ -1,0 +1,63 @@
+{
+  "page": {
+    "title": "OPERA SYNOPSES",
+    "heroImage": {
+      "src": "../images/hoffmann_story.jpg",
+      "width": 466,
+      "height": 500,
+      "alt": "Tales of Hoffmann 2011; Hoffmann asleep; photo by George Schowerer",
+      "title": "Tales of Hoffmann 2011; photo by George Schowerer"
+    },
+    "britannicaHighlight": {
+      "prefix": "Our opera synopses are featured in the ",
+      "linkText": "Encyclopædia Britannica",
+      "url": "http://corporate.britannica.com/regina-opera-company/",
+      "suffix": "!"
+    },
+    "intro": "Welcome to Regina Opera’s collection of opera synopses – the stories of all the different operas we’ve done in our over four decades of performing. Our original synopses are being featured in the Encyclopædia Britannica, which invited us to join its Publishing Partner Program, a consortium of cultural and educational institutions who contribute their expertise to the encyclopædia.",
+    "partnerProgramUrl": "http://corporate.britannica.com/publishing-partner-program/",
+    "permissions": {
+      "textBeforeEmail": "If you’d like to use a synopsis for your website or printed program, please send an e-mail to ",
+      "emailLabel": "reginaoperaco@gmail.com",
+      "emailAddress": "info@reginaopera.org",
+      "textAfterEmail": " letting us know, and please be sure to credit Regina Opera and Linda Cantoni."
+    }
+  },
+  "synopses": [
+    { "title": "Aida", "href": "../aida.htm", "lang": "it" },
+    { "title": "Un Ballo in Maschera", "href": "../ballo.htm", "lang": "it" },
+    { "title": "The Barber of Seville", "href": "../barbiere.htm", "lang": null },
+    { "title": "La Bohème", "href": "../boheme.htm", "lang": "it" },
+    { "title": "Carmen", "href": "../carmen.htm", "lang": null },
+    { "title": "Cavalleria Rusticana", "href": "../cavalleria.htm", "lang": "it" },
+    { "title": "Così fan tutte", "href": "../cosi.htm", "lang": "it" },
+    { "title": "Don Giovanni", "href": "../dongiov.htm", "lang": "it" },
+    { "title": "Don Pasquale", "href": "../donpasq.htm", "lang": "it" },
+    { "title": "L’Elisir d’amore", "href": "../elixir.htm", "lang": "it" },
+    { "title": "Faust", "href": "../faust.htm", "lang": null },
+    { "title": "Die Fledermaus", "href": "../fledermaus.htm", "lang": "de" },
+    { "title": "Gianni Schicchi", "href": "../Schicchi.htm", "lang": "it" },
+    { "title": "Hansel and Gretel", "href": "../hansel.htm", "lang": null },
+    { "title": "Lucia di Lammermoor", "href": "../lucia.htm", "lang": "it" },
+    { "title": "Madama Butterfly", "href": "../butterfly.htm", "lang": null },
+    { "title": "The Magic Flute", "href": "../magicflute.htm", "lang": null },
+    { "title": "Manon Lescaut", "href": "../manon.htm", "lang": "fr" },
+    { "title": "The Marriage of Figaro", "href": "../figaro.htm", "lang": null },
+    { "title": "The Medium", "href": "../menotti.htm", "lang": null },
+    { "title": "The Merry Widow", "href": "../widow.htm", "lang": null },
+    { "title": "The Mikado", "href": "../mikado.htm", "lang": null },
+    { "title": "Otello", "href": "../otello.htm", "lang": "it" },
+    { "title": "I Pagliacci", "href": "../pagliacci.htm", "lang": "it" },
+    { "title": "Rigoletto", "href": "../rigoletto.htm", "lang": "it" },
+    { "title": "La Serva Padrona", "href": "../suorangelica.htm#story_serva", "lang": "it" },
+    { "title": "Suor Angelica", "href": "../suorangelica.htm#story_suor", "lang": "it" },
+    { "title": "The Student Prince", "href": "../studentprince.htm", "lang": null },
+    { "title": "Il Tabarro", "href": "../tabarro.htm", "lang": null },
+    { "title": "The Tales of Hoffmann", "href": "../hoffmann.htm", "lang": null },
+    { "title": "The Telephone", "href": "../menotti.htm", "lang": null },
+    { "title": "Tosca", "href": "../tosca.htm", "lang": "it" },
+    { "title": "La Traviata", "href": "../traviata.htm", "lang": "it" },
+    { "title": "Il Trovatore", "href": "../trovatore.htm", "lang": "it" },
+    { "title": "Turandot", "href": "../turandot.htm", "lang": null }
+  ]
+}
